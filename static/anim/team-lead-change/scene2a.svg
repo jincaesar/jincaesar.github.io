@@ -1,0 +1,549 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 640 360" width="640" height="360"
+     role="img" aria-labelledby="title">
+  <title id="title">처음엔 묻고 답하는 사이. 진이 질문하면 제미나이가 곧바로 답하고 둘이 함께 뛰는 6초 반복 장면</title>
+
+  <defs>
+    <linearGradient id="gemColor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5B7CFA"/>
+      <stop offset="1" stop-color="#9B6BF2"/>
+    </linearGradient>
+
+    <style>
+      svg {
+        font-family:'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;
+      }
+      .ink {
+        stroke:#191919;
+        stroke-width:3.5;
+        stroke-linecap:round;
+        stroke-linejoin:round;
+      }
+      .label {
+        font-size:17px;
+        font-weight:700;
+        fill:#252525;
+        text-anchor:middle;
+      }
+      .speech {
+        font-size:20px;
+        font-weight:700;
+        fill:#191919;
+        text-anchor:middle;
+      }
+      .motion {
+        transform-box:fill-box;
+        transform-origin:center;
+        animation-duration:6s;
+        animation-iteration-count:infinite;
+        animation-timing-function:ease-in-out;
+      }
+      .jin {
+        animation-name:jinMove;
+        transform-origin:50% 90%;
+      }
+      .gemini {
+        animation-name:gemMove;
+        transform-origin:center bottom;
+      }
+      .jinGaze {animation-name:jinLook}
+      .gemGaze {animation-name:gemLook}
+      .normalEyes {animation-name:normalEyes}
+      .smileEyes {
+        opacity:0;
+        animation-name:smileEyes;
+      }
+      .bubble {
+        opacity:0;
+        transform:scale(.78);
+        transform-origin:center bottom;
+      }
+      .q1,.q2 {transform-origin:67% 100%}
+      .a1,.a2 {transform-origin:33% 100%}
+      .q1 {animation-name:questionOne}
+      .a1 {animation-name:answerOne}
+      .q2 {animation-name:questionTwo}
+      .a2 {animation-name:answerTwo}
+      .spark {
+        opacity:0;
+        transform:scale(0);
+      }
+      .sparkA {animation-name:twinkleA}
+      .sparkB {animation-name:twinkleB}
+      .sparkC {animation-name:twinkleC}
+      .point {
+        animation-name:point;
+        transform-origin:0% 88%;
+        transform:scale(0);
+      }
+      .jinShadow {animation-name:jinShadow}
+      .gemShadow {animation-name:gemShadow}
+
+      /* 진의 갸웃, 질문, 끄덕임, 마지막 점프 */
+      @keyframes jinMove {
+        0%,100% {
+          transform:translate(0,0) rotate(-3deg) scale(1);
+        }
+        4% {
+          transform:translate(0,-1px) rotate(-6deg) scale(1);
+        }
+        6.67% {
+          transform:translate(0,0) rotate(-4deg) scale(1);
+        }
+        11%,21% {
+          transform:translate(4px,0) rotate(7deg) scale(1);
+        }
+        25% {
+          transform:translate(2px,0) rotate(4deg) scale(1);
+        }
+        32% {
+          transform:translate(1px,-2px) rotate(2deg) scale(1);
+        }
+        39% {
+          transform:translate(2px,0) rotate(4deg) scale(1);
+        }
+        41% {
+          transform:translate(2px,-3px) rotate(2deg) scale(1);
+        }
+        44% {
+          transform:translate(3px,4px) rotate(6deg) scale(1.04,.92);
+        }
+        47% {
+          transform:translate(1px,-2px) rotate(1deg) scale(.99,1.02);
+        }
+        50% {
+          transform:translate(0,0) rotate(-3deg) scale(1);
+        }
+        54%,62% {
+          transform:translate(4px,0) rotate(8deg) scale(1);
+        }
+        67% {
+          transform:translate(2px,0) rotate(4deg) scale(1);
+        }
+        73% {
+          transform:translate(1px,-2px) rotate(2deg) scale(1);
+        }
+        79% {
+          transform:translate(2px,0) rotate(4deg) scale(1);
+        }
+        82% {
+          transform:translate(3px,3px) rotate(6deg) scale(1.035,.94);
+        }
+        85% {
+          transform:translate(1px,-2px) rotate(2deg) scale(1);
+        }
+        90% {
+          transform:translate(2px,0) rotate(5deg) scale(1);
+        }
+        91.5% {
+          transform:translate(2px,1px) rotate(4deg) scale(1.06,.9);
+        }
+        94.5% {
+          transform:translate(5px,-19px) rotate(5deg) scale(.98,1.04);
+        }
+        97.5% {
+          transform:translate(2px,1px) rotate(2deg) scale(1.055,.91);
+        }
+        99% {
+          transform:translate(0,-1px) rotate(-1deg) scale(1);
+        }
+      }
+
+      @keyframes jinLook {
+        0%,100% {transform:translate(2px,0)}
+        6%,24% {transform:translate(6px,-1px)}
+        29%,39% {transform:translate(7px,0)}
+        45%,49% {transform:translate(4px,0)}
+        54%,66% {transform:translate(6px,-1px)}
+        72%,89% {transform:translate(7px,0)}
+        94%,97% {transform:translate(6px,0)}
+      }
+      @keyframes normalEyes {
+        0%,39.5%,49%,78.5%,88%,100% {
+          opacity:1;
+          transform:scaleY(1);
+        }
+        40.5%,48%,79.5%,87% {
+          opacity:0;
+          transform:scaleY(.15);
+        }
+      }
+      @keyframes smileEyes {
+        0%,39.5%,49%,78.5%,88%,100% {
+          opacity:0;
+          transform:scaleY(.3);
+        }
+        40.5%,48%,79.5%,87% {
+          opacity:1;
+          transform:scaleY(1);
+        }
+      }
+
+      /* 질문할 때만 옆구리에서 나오는 장갑 팔 */
+      @keyframes point {
+        0%,6.67%,23.33%,50%,66%,100% {
+          transform:rotate(18deg) scale(0);
+        }
+        9%,52.5% {
+          transform:rotate(-4deg) scale(1.04);
+        }
+        11%,19%,54%,62% {
+          transform:rotate(0) scale(1);
+        }
+        21%,64% {
+          transform:rotate(6deg) scale(.9);
+        }
+      }
+
+      /* 제미나이의 빠른 두 박자 대답 */
+      @keyframes gemMove {
+        0%,6.67%,18.5%,39%,50%,59%,80%,90%,100% {
+          transform:translate(0,0) scale(1) rotate(0);
+        }
+        3% {
+          transform:translate(0,-4px) scale(.99,1.02) rotate(-2deg);
+        }
+        12%,17% {
+          transform:translate(-2px,0) scale(1) rotate(-4deg);
+        }
+        20%,29%,60.5%,69% {
+          transform:translate(0,0) scale(1.07,.89) rotate(-2deg);
+        }
+        23.5% {
+          transform:translate(-3px,-17px) scale(.98,1.04) rotate(-5deg);
+        }
+        27%,36%,67%,76% {
+          transform:translate(0,0) scale(1.055,.92) rotate(-1deg);
+        }
+        32.5% {
+          transform:translate(-2px,-11px) scale(.99,1.03) rotate(-4deg);
+        }
+        43%,47% {
+          transform:translate(-2px,-2px) scale(1) rotate(-4deg);
+        }
+        54%,57% {
+          transform:translate(-2px,0) scale(1) rotate(-5deg);
+        }
+        63.5% {
+          transform:translate(-4px,-19px) scale(.975,1.05) rotate(-6deg);
+        }
+        72% {
+          transform:translate(-3px,-13px) scale(.98,1.04) rotate(-4deg);
+        }
+        84%,88% {
+          transform:translate(-2px,-2px) scale(1) rotate(-4deg);
+        }
+        91.5% {
+          transform:translate(-2px,0) scale(1.06,.9) rotate(-4deg);
+        }
+        94.5% {
+          transform:translate(-5px,-19px) scale(.98,1.04) rotate(-5deg);
+        }
+        97.5% {
+          transform:translate(-2px,0) scale(1.055,.91) rotate(-2deg);
+        }
+        99% {
+          transform:translate(0,-1px) scale(1) rotate(0);
+        }
+      }
+      @keyframes gemLook {
+        0%,100% {transform:translateX(-2px)}
+        7%,19%,40%,57%,80%,97% {transform:translateX(-6px)}
+        24%,33%,64%,73% {transform:translate(-4px,-1px)}
+      }
+
+      /* 첫 번째 질문 0.4~1.4초 */
+      @keyframes questionOne {
+        0%,6.67%,23.33%,100% {
+          opacity:0;
+          transform:scale(.78);
+        }
+        9% {opacity:1;transform:scale(1.045)}
+        10.5%,20.8% {opacity:1;transform:scale(1)}
+      }
+
+      /* 첫 번째 답변 1.2~2.4초 */
+      @keyframes answerOne {
+        0%,20%,40%,100% {
+          opacity:0;
+          transform:scale(.78);
+        }
+        22% {opacity:1;transform:scale(1.065)}
+        24%,37% {opacity:1;transform:scale(1)}
+      }
+
+      /* 두 번째 질문 3.0~4.0초 */
+      @keyframes questionTwo {
+        0%,50%,66.67%,100% {
+          opacity:0;
+          transform:scale(.78);
+        }
+        52.3% {opacity:1;transform:scale(1.045)}
+        54%,64% {opacity:1;transform:scale(1)}
+      }
+
+      /* 두 번째 답변은 질문 0.6초 뒤에 시작 */
+      @keyframes answerTwo {
+        0%,60%,89%,100% {
+          opacity:0;
+          transform:scale(.78);
+        }
+        61.8% {opacity:1;transform:scale(1.065)}
+        63.5%,85% {opacity:1;transform:scale(1)}
+      }
+
+      @keyframes twinkleA {
+        0%,20%,38%,60%,82%,100% {
+          opacity:0;
+          transform:scale(0) rotate(-15deg);
+        }
+        23%,63% {
+          opacity:1;
+          transform:scale(1.15) rotate(5deg);
+        }
+        28%,68% {
+          opacity:1;
+          transform:scale(.75) rotate(0);
+        }
+        32%,73% {
+          opacity:1;
+          transform:scale(1) rotate(8deg);
+        }
+      }
+      @keyframes twinkleB {
+        0%,22%,39%,61%,80%,100% {
+          opacity:0;
+          transform:scale(0) rotate(-10deg);
+        }
+        25%,64% {
+          opacity:1;
+          transform:scale(1.1) rotate(8deg);
+        }
+        30%,69% {
+          opacity:.65;
+          transform:scale(.65) rotate(0);
+        }
+        34%,74% {
+          opacity:1;
+          transform:scale(1.05) rotate(10deg);
+        }
+      }
+      @keyframes twinkleC {
+        0%,24%,37%,63%,79%,100% {
+          opacity:0;
+          transform:scale(0);
+        }
+        27%,66% {opacity:1;transform:scale(1)}
+        31%,71% {opacity:1;transform:scale(.8)}
+        34%,75% {opacity:1;transform:scale(1.15)}
+      }
+
+      @keyframes jinShadow {
+        0%,90%,98%,100% {opacity:1;transform:scaleX(1)}
+        94.5% {opacity:.45;transform:scaleX(.72)}
+      }
+      @keyframes gemShadow {
+        0%,20%,27%,29%,36%,60.5%,67%,69%,76%,90%,98%,100% {
+          opacity:1;
+          transform:scaleX(1);
+        }
+        23.5%,32.5%,63.5%,72%,94.5% {
+          opacity:.45;
+          transform:scaleX(.72);
+        }
+      }
+    </style>
+
+    <!-- v4 공통 몸통과 눈 -->
+    <rect id="body" class="ink" x="-60" y="-42.5"
+          width="120" height="85" rx="32"/>
+    <g id="eyes" class="ink" fill="#fff">
+      <ellipse cx="-17" cy="-19" rx="12" ry="13.5"/>
+      <ellipse cx="17" cy="-19" rx="12" ry="13.5"/>
+    </g>
+
+    <!-- 웃는 반달눈 -->
+    <g id="happyEyes" fill="none" stroke="#191919"
+       stroke-width="4" stroke-linecap="round">
+      <path d="M-28 -15Q-17 -32 -6 -15"/>
+      <path d="M6 -15Q17 -32 28 -15"/>
+    </g>
+
+    <!-- 검지를 든 흰 장갑 -->
+    <g id="pointGlove" fill="#fff" stroke="#191919"
+       stroke-width="2.6" stroke-linejoin="round"
+       stroke-linecap="round">
+      <path d="M-10 8
+               C-16 3 -17 -4 -13 -8
+               Q-10 -11 -6 -7
+               L-6 -21
+               C-6 -29 3 -29 4 -22
+               L4 -10
+               Q9 -14 13 -9
+               Q19 -10 19 -4
+               Q23 0 19 6
+               Q16 11 9 12L-6 12Z"/>
+      <path d="M-13 -8Q-5 -8 -4 0
+               M4 -10L4 -4
+               M13 -9L12 -3
+               M19 -4L17 1"
+            fill="none" stroke-width="2.2"/>
+      <path d="M-10 8Q0 11 11 8
+               Q15 8 15 12L14 17
+               Q13 20 9 19L-9 18
+               Q-13 18 -13 14L-13 11Q-13 8 -10 8Z"/>
+      <path d="M-8 14Q0 16 10 14"
+            fill="none" stroke="#D1D7DE" stroke-width="1.7"/>
+    </g>
+
+    <!-- 말풍선 -->
+    <path id="questionBubble"
+          d="M-58 -26H58
+             Q76 -26 76 -8V8
+             Q76 26 58 26H38
+             L42 42L19 26H-58
+             Q-76 26 -76 8V-8
+             Q-76 -26 -58 -26Z"
+          fill="#FFF" stroke="#191919" stroke-width="3"
+          stroke-linejoin="round"/>
+    <path id="answerBubble"
+          d="M-58 -26H58
+             Q76 -26 76 -8V8
+             Q76 26 58 26H-19
+             L-42 42L-38 26H-58
+             Q-76 26 -76 8V-8
+             Q-76 -26 -58 -26Z"
+          fill="#F0EEFF" stroke="#191919" stroke-width="3"
+          stroke-linejoin="round"/>
+
+    <!-- 작은 반짝이 -->
+    <path id="sparkle"
+          d="M0 -14Q2 -3 12 0
+             Q2 3 0 14Q-2 3 -12 0
+             Q-2 -3 0 -14Z"
+          stroke="#191919" stroke-width="2"
+          stroke-linejoin="round"/>
+  </defs>
+
+  <rect width="640" height="360" fill="#fff"/>
+
+  <!-- 바닥 그림자 -->
+  <g fill="#E9EBEF">
+    <ellipse class="motion jinShadow"
+             cx="220" cy="255" rx="54" ry="6"/>
+    <ellipse class="motion gemShadow"
+             cx="420" cy="255" rx="54" ry="6"/>
+  </g>
+
+  <!-- 진 -->
+  <g transform="translate(220 210)">
+    <g class="motion jin">
+      <path d="M-8 -39Q-17 -50 -10 -57
+               Q-5 -48 0 -47
+               Q-2 -60 9 -65
+               Q5 -53 8 -48
+               Q17 -57 24 -52
+               Q14 -47 13 -39"
+            fill="#E6E6E6" class="ink"/>
+      <use href="#body" fill="#E6E6E6"/>
+
+      <g class="motion jinGaze">
+        <g class="motion normalEyes">
+          <use href="#eyes"/>
+        </g>
+        <g class="motion smileEyes">
+          <use href="#happyEyes"/>
+        </g>
+      </g>
+
+      <g transform="translate(0 17)" fill="none"
+         stroke="#30343A" stroke-linecap="round"
+         stroke-linejoin="round">
+        <path d="M-13 -10
+                 C-13 -23 13 -24 13 -10
+                 C13 -2 1 -3 0 5"
+              stroke-width="6.8"/>
+        <circle cy="15" r="3.8" fill="#30343A" stroke="none"/>
+      </g>
+    </g>
+
+    <!-- 질문하는 오른팔 -->
+    <g transform="translate(59 8)">
+      <g class="motion point">
+        <path d="M0 0C16 9 34 4 35 -16Q36 -23 34 -29"
+              fill="none" stroke="#191919" stroke-width="4"
+              stroke-linecap="round" stroke-linejoin="round"/>
+        <g transform="translate(34 -39) rotate(18)">
+          <use href="#pointGlove"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- 제미나이 -->
+  <g transform="translate(420 210)">
+    <g class="motion gemini">
+      <use href="#body" fill="url(#gemColor)"/>
+      <g class="motion gemGaze">
+        <use href="#eyes"/>
+      </g>
+      <path d="M0 -3
+               C3 10 6 14 21 18
+               C6 21 3 25 0 39
+               C-3 25 -6 21 -21 18
+               C-6 14 -3 10 0 -3Z"
+            fill="#fff"/>
+    </g>
+  </g>
+
+  <!-- 제미나이 옆 반짝이 -->
+  <g transform="translate(509 157)">
+    <g class="motion spark sparkA">
+      <use href="#sparkle" fill="#FFD65B"/>
+    </g>
+  </g>
+  <g transform="translate(534 181) scale(.7)">
+    <g class="motion spark sparkB">
+      <use href="#sparkle" fill="#BCA9FF"/>
+    </g>
+  </g>
+  <g transform="translate(516 205) scale(.52)">
+    <g class="motion spark sparkC">
+      <use href="#sparkle" fill="#FFD65B"/>
+    </g>
+  </g>
+
+  <!-- 첫 번째 대화 -->
+  <g transform="translate(199 78)">
+    <g class="motion bubble q1">
+      <use href="#questionBubble"/>
+      <text class="speech" y="7">이건 뭐야?</text>
+    </g>
+  </g>
+  <g transform="translate(441 78)">
+    <g class="motion bubble a1">
+      <use href="#answerBubble"/>
+      <text class="speech" y="7">바로 답!</text>
+    </g>
+  </g>
+
+  <!-- 두 번째 대화 -->
+  <g transform="translate(199 78)">
+    <g class="motion bubble q2">
+      <use href="#questionBubble"/>
+      <text class="speech" y="7">그럼 이건?</text>
+    </g>
+  </g>
+  <g transform="translate(441 78)">
+    <g class="motion bubble a2">
+      <use href="#answerBubble"/>
+      <text class="speech" y="7">이것도!</text>
+    </g>
+  </g>
+
+  <!-- 이름표 -->
+  <g class="label">
+    <text x="220" y="292">진</text>
+    <text x="420" y="292">제미나이</text>
+  </g>
+</svg>

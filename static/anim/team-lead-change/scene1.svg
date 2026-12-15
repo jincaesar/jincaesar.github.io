@@ -1,0 +1,560 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 640 360" width="640" height="360"
+     role="img" aria-labelledby="title" overflow="hidden">
+  <title id="title">들어가며 — 진의 손짓에 제미나이가 가장 먼저 달려오고, 챗GPT와 클로드가 합류해 작은 AI 비서 팀이 탄생합니다.</title>
+
+  <defs>
+    <linearGradient id="gemColor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5B7CFA"/>
+      <stop offset="1" stop-color="#9B6BF2"/>
+    </linearGradient>
+
+    <style>
+      svg {
+        font-family:'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;
+      }
+      .ink {
+        stroke:#191919;
+        stroke-width:3.5;
+        stroke-linecap:round;
+        stroke-linejoin:round;
+      }
+      .arm {
+        fill:none;
+        stroke:#191919;
+        stroke-width:4;
+        stroke-linecap:round;
+        stroke-linejoin:round;
+      }
+      .label {
+        font-size:17px;
+        font-weight:700;
+        fill:#252525;
+        text-anchor:middle;
+      }
+      .motion {
+        transform-box:fill-box;
+        transform-origin:center;
+        animation-duration:6s;
+        animation-iteration-count:infinite;
+        animation-timing-function:ease-in-out;
+      }
+      .scene {animation-name:sceneFade}
+      .visitors {animation-name:visitorsFade}
+      .jinPosition {animation-name:jinPosition}
+      .jin {animation-name:jinIdle}
+      .jinEyes {animation-name:look}
+      .beckonArm {
+        animation-name:armAppear;
+        transform-origin:25% 100%;
+      }
+      .wrist {
+        animation-name:beckon;
+        transform-origin:48% 88%;
+      }
+      .gemPosition {
+        animation-name:gemEnter;
+        animation-timing-function:linear;
+      }
+      .gemini {
+        animation-name:gemBounce;
+        transform-origin:center bottom;
+      }
+      .gptPosition {animation-name:gptEnter}
+      .gpt {animation-name:gptIdle}
+      .gptEyes {animation-name:focus}
+      .claudePosition {animation-name:claudeEnter}
+      .claude {
+        animation-name:claudeWalk;
+        transform-origin:center bottom;
+      }
+      .claudeEyes {animation-name:sleepy}
+      .jump {
+        animation-name:teamJump;
+        transform-origin:center bottom;
+      }
+      .bubble {
+        animation-name:bubblePop;
+        transform-origin:50% 100%;
+      }
+      .ovalReveal {
+        animation-name:drawOval;
+        animation-timing-function:linear;
+        stroke-dasharray:1000 1000;
+        stroke-dashoffset:1000;
+      }
+      .oval {animation-name:ovalFade}
+
+      /* 5.6~6초 장면 전환 */
+      @keyframes sceneFade {
+        0%,93.333%,100% {opacity:1}
+        96.7% {opacity:.62}
+      }
+      @keyframes visitorsFade {
+        0%,93.333% {opacity:1}
+        97.5%,100% {opacity:0}
+      }
+
+      /* 진이 가운데에서 손짓한 뒤 왼쪽으로 자리를 내줌 */
+      @keyframes jinPosition {
+        0%,11% {transform:translateX(72px)}
+        23%,93.333% {transform:translateX(0)}
+        100% {transform:translateX(72px)}
+      }
+      @keyframes jinIdle {
+        0%,100% {transform:rotate(-3deg)}
+        4%,10% {transform:rotate(6deg)}
+        14% {transform:rotate(-4deg)}
+        22% {transform:rotate(5deg)}
+        30% {transform:rotate(-3deg)}
+        40% {transform:rotate(-6deg)}
+        50% {transform:rotate(3deg)}
+        57% {transform:rotate(-3deg)}
+        64%,76% {transform:rotate(0)}
+        85% {transform:rotate(4deg)}
+        93.333% {transform:rotate(-4deg)}
+      }
+      @keyframes look {
+        0%,100% {transform:translateX(0)}
+        3%,23% {transform:translate(7px,-2px)}
+        29% {transform:translateX(3px)}
+        35%,46% {transform:translate(-7px,-2px)}
+        51%,57% {transform:translate(0,-3px)}
+        63%,76% {transform:translateX(0)}
+        84%,90% {transform:translateX(4px)}
+      }
+      @keyframes armAppear {
+        0%,13.333%,100% {
+          transform:scale(0);
+          opacity:0;
+        }
+        1.8% {
+          transform:scale(1.05);
+          opacity:1;
+        }
+        3%,11.3% {
+          transform:scale(1);
+          opacity:1;
+        }
+      }
+      @keyframes beckon {
+        0%,13.333%,100% {transform:rotate(0)}
+        2.2%,6.2%,10.2% {transform:rotate(23deg)}
+        4.2%,8.2%,12.2% {transform:rotate(-28deg)}
+      }
+
+      /* 제미나이 0.6~1.6초 */
+      @keyframes gemEnter {
+        0%,10% {transform:translateX(326px)}
+        15% {transform:translateX(218px)}
+        18.333% {transform:translateX(149px)}
+        22.5% {transform:translateX(66px)}
+        26.667%,100% {transform:translateX(0)}
+      }
+      @keyframes gemBounce {
+        0%,10% {
+          transform:translateY(0) scale(1);
+        }
+        14% {
+          transform:translateY(-37px) scale(.96,1.06) rotate(-7deg);
+        }
+        17.5% {
+          transform:translateY(0) scale(1.12,.82) rotate(-3deg);
+        }
+        18.6% {
+          transform:translateY(-5px) scale(.94,1.09);
+        }
+        22% {
+          transform:translateY(-30px) scale(.98,1.04) rotate(-6deg);
+        }
+        25.5% {
+          transform:translateY(-3px) scale(.96,1.06);
+        }
+        26.667% {
+          transform:translateY(0) scale(1.17,.76);
+        }
+        28.3% {
+          transform:translateY(-5px) scale(.97,1.05);
+        }
+        30% {
+          transform:translateY(0) scale(1.035,.95);
+        }
+        32%,45%,63%,76%,93.333%,100% {
+          transform:translateY(0) scale(1) rotate(0);
+        }
+        38% {
+          transform:translateY(-9px) scale(.99,1.03) rotate(-4deg);
+        }
+        43% {
+          transform:translateY(0) scale(1.05,.93);
+        }
+        51%,57% {
+          transform:translate(-2px,-2px) rotate(-5deg);
+        }
+        80% {
+          transform:translateY(0) scale(1.05,.93);
+        }
+        85% {
+          transform:translateY(-10px) scale(.98,1.04);
+        }
+        90% {
+          transform:translateY(0) scale(1.06,.91);
+        }
+      }
+
+      /* 챗GPT 1.0~2.6초 */
+      @keyframes gptEnter {
+        0%,16.667% {transform:translateX(206px)}
+        23% {transform:translateX(157px)}
+        30% {transform:translateX(94px)}
+        36% {transform:translateX(44px)}
+        43.333%,100% {transform:translateX(0)}
+      }
+      @keyframes gptIdle {
+        0%,16.667%,43.333%,64%,76%,100% {
+          transform:translateY(0) rotate(0);
+        }
+        22% {transform:translateY(-5px) rotate(-3deg)}
+        27% {transform:translateY(0) rotate(2deg)}
+        32% {transform:translateY(-5px) rotate(-3deg)}
+        37% {transform:translateY(0) rotate(2deg)}
+        41% {transform:translateY(-3px) rotate(-2deg)}
+        51% {transform:translateY(-2px) rotate(-2deg)}
+        58% {transform:translateY(-2px) rotate(2deg)}
+        85% {transform:translateY(-3px)}
+        93.333% {transform:translateY(0)}
+      }
+      @keyframes focus {
+        0%,16.667%,100% {
+          transform:translateX(0) scaleY(.92);
+        }
+        22%,28% {
+          transform:translateX(-7px) scaleY(.42);
+        }
+        31%,34% {
+          transform:translateX(5px) scaleY(.48);
+        }
+        38%,43.333% {
+          transform:translateX(-7px) scaleY(.38);
+        }
+        48%,55% {
+          transform:translateX(-4px) scaleY(.58);
+        }
+        59%,65% {
+          transform:translateX(-2px) scaleY(.48);
+        }
+        70%,78% {
+          transform:translateX(0) scaleY(.92);
+        }
+        88% {
+          transform:translateX(-4px) scaleY(.58);
+        }
+      }
+
+      /* 클로드 1.0~3.0초 */
+      @keyframes claudeEnter {
+        0%,16.667% {transform:translateX(-186px)}
+        23% {transform:translateX(-154px)}
+        30% {transform:translateX(-113px)}
+        37% {transform:translateX(-69px)}
+        44% {transform:translateX(-26px)}
+        50%,100% {transform:translateX(0)}
+      }
+      @keyframes claudeWalk {
+        0%,16.667%,100% {transform:rotate(-3deg)}
+        20% {transform:translateY(-4px) rotate(7deg)}
+        24% {transform:translateY(0) rotate(-6deg)}
+        28% {transform:translateY(-5px) rotate(7deg)}
+        32% {transform:translateY(0) rotate(-6deg)}
+        36% {transform:translateY(-5px) rotate(7deg)}
+        40% {transform:translateY(0) rotate(-6deg)}
+        44% {transform:translateY(-4px) rotate(6deg)}
+        48% {transform:translateY(0) rotate(-3deg)}
+        50% {transform:translateY(0) scale(1.035,.95)}
+        53% {transform:translateY(0) scale(1) rotate(2deg)}
+        60% {transform:translateY(-3px) rotate(3deg)}
+        65%,76% {transform:translateY(0) rotate(0)}
+        84% {transform:translateY(-3px) rotate(3deg)}
+        93.333% {transform:translateY(0) rotate(-3deg)}
+      }
+      @keyframes sleepy {
+        0%,100% {transform:scaleY(.82)}
+        15%,22%,48%,55%,69% {transform:scaleY(.5)}
+        33%,62%,80%,94% {transform:scaleY(.95)}
+        88.5% {transform:scaleY(.35)}
+        90% {transform:scaleY(1)}
+      }
+
+      /* 3.0~3.6초 말풍선 */
+      @keyframes bubblePop {
+        0%,50%,100% {
+          transform:scale(0);
+          opacity:0;
+        }
+        51% {opacity:1}
+        54% {
+          transform:scale(1.12);
+          opacity:1;
+        }
+        56.5% {
+          transform:scale(.96);
+          opacity:1;
+        }
+        60%,93.333% {
+          transform:scale(1);
+          opacity:1;
+        }
+        97.5% {
+          transform:scale(.85);
+          opacity:0;
+        }
+      }
+
+      /* 3.6~4.6초 점선 타원과 단체 점프 */
+      @keyframes drawOval {
+        0%,60% {stroke-dashoffset:1000}
+        76.667%,100% {stroke-dashoffset:0}
+      }
+      @keyframes ovalFade {
+        0%,59.9% {opacity:0}
+        60%,93.333% {opacity:1}
+        97.5%,100% {opacity:0}
+      }
+      @keyframes teamJump {
+        0%,64%,76.667%,100% {
+          transform:translateY(0) scale(1);
+        }
+        66% {
+          transform:translateY(0) scale(1.07,.89);
+        }
+        68% {
+          transform:translateY(-11px) scale(.97,1.05);
+        }
+        70% {
+          transform:translateY(-21px) scale(1);
+        }
+        72% {
+          transform:translateY(-12px) scale(.98,1.03);
+        }
+        74% {
+          transform:translateY(0) scale(1.09,.86);
+        }
+        75.5% {
+          transform:translateY(-2px) scale(.99,1.02);
+        }
+      }
+    </style>
+
+    <!-- v4 공통 몸통과 눈 -->
+    <rect id="body" class="ink" x="-60" y="-42.5"
+          width="120" height="85" rx="32"/>
+    <g id="eyes" class="ink" fill="#fff">
+      <ellipse cx="-17" cy="-19" rx="12" ry="13.5"/>
+      <ellipse cx="17" cy="-19" rx="12" ry="13.5"/>
+    </g>
+
+    <!-- v4 펼친 흰 장갑 -->
+    <g id="glove" fill="#fff" stroke="#191919" stroke-width="2.6"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-9 8
+               C-15 5 -17 0 -16 -5
+               C-15 -9 -11 -10 -8 -7
+               L-7 -5 L-8 -13
+               C-9 -20 -2 -22 1 -16
+               L2 -11 L3 -17
+               C4 -23 11 -22 12 -16
+               L12 -10
+               C15 -15 21 -12 20 -6
+               L18 1
+               C17 7 13 10 9 12
+               L-6 12Z"/>
+      <path d="M-8 -7C-4 -6 -2 -3 -3 0
+               M2 -11L3 -6 M12 -10L11 -5"
+            fill="none" stroke-width="2.2"/>
+      <path d="M-10 8Q0 11 11 8
+               Q15 8 15 12L14 17
+               Q13 20 9 19L-9 18
+               Q-13 18 -13 14L-13 11Q-13 8 -10 8Z"/>
+      <path d="M-8 14Q0 16 10 14"
+            fill="none" stroke="#D1D7DE" stroke-width="1.7"/>
+    </g>
+
+    <!-- v4 육각 매듭 -->
+    <g id="knot" fill="none" stroke="#fff" stroke-width="3.1"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 -19L16.5 -9.5V9.5L0 19L-16.5 9.5V-9.5Z"/>
+      <path d="M0 -19L7 -7L17 -1
+               M16.5 9.5H3L-7 15
+               M-16.5 9.5L-10 -2L-10 -13
+               M-16.5 -9.5H-3L7 -15
+               M16.5 -9.5L10 2L10 13
+               M0 19L-7 7L-17 1"/>
+      <path d="M0 -7L6 -3.5V3.5L0 7L-6 3.5V-3.5Z"/>
+    </g>
+
+    <!-- 점선 모양을 유지하면서 타원을 순차적으로 드러내는 마스크 -->
+    <mask id="ovalMask" maskUnits="userSpaceOnUse"
+          x="0" y="0" width="640" height="360">
+      <path class="motion ovalReveal"
+            d="M320 29
+               A313 155 0 0 1 633 184
+               A313 155 0 0 1 320 339
+               A313 155 0 0 1 7 184
+               A313 155 0 0 1 320 29"
+            pathLength="1000"
+            fill="none" stroke="#fff" stroke-width="12"/>
+    </mask>
+  </defs>
+
+  <rect width="640" height="360" fill="#fff"/>
+
+  <g class="motion scene">
+
+    <!-- 네 명을 감싸는 점선 타원 -->
+    <g class="motion oval" mask="url(#ovalMask)">
+      <ellipse cx="320" cy="184" rx="313" ry="155"
+               fill="none" stroke="#8793A3"
+               stroke-width="2.5" stroke-linecap="round"
+               stroke-dasharray="6 8"/>
+    </g>
+
+    <!-- 진 / 처음에는 화면 중앙, 최종 위치 x=248 -->
+    <g transform="translate(248 198)">
+      <g class="motion jinPosition">
+        <g class="motion jump">
+
+          <!-- v4 오른팔과 펼친 장갑 -->
+          <g transform="translate(55 0)">
+            <g class="motion beckonArm">
+              <path class="arm"
+                    d="M0 0C21 -6 23 -34 10 -51Q5 -60 0 -68"/>
+              <g transform="translate(-2 -74) rotate(13) scale(1.35)">
+                <g class="motion wrist">
+                  <use href="#glove"/>
+                </g>
+              </g>
+            </g>
+          </g>
+
+          <g class="motion jin">
+            <path d="M-8 -39Q-17 -50 -10 -57
+                     Q-5 -48 0 -47
+                     Q-2 -60 9 -65
+                     Q5 -53 8 -48
+                     Q17 -57 24 -52
+                     Q14 -47 13 -39"
+                  fill="#E6E6E6" class="ink"/>
+            <use href="#body" fill="#E6E6E6"/>
+            <g class="motion jinEyes">
+              <use href="#eyes"/>
+            </g>
+            <g transform="translate(0 17)"
+               fill="none" stroke="#30343A"
+               stroke-linecap="round" stroke-linejoin="round">
+              <path d="M-13 -10
+                       C-13 -23 13 -24 13 -10
+                       C13 -2 1 -3 0 5"
+                    stroke-width="6.8"/>
+              <circle cy="15" r="3.8" fill="#30343A" stroke="none"/>
+            </g>
+          </g>
+        </g>
+        <text class="label" x="0" y="76">진</text>
+      </g>
+    </g>
+
+    <g class="motion visitors">
+
+      <!-- 제미나이 / 가장 먼저 도착, 최종 위치 x=392 -->
+      <g transform="translate(392 198)">
+        <g class="motion gemPosition">
+          <g class="motion jump">
+            <g class="motion gemini">
+              <use href="#body" fill="url(#gemColor)"/>
+              <use href="#eyes"/>
+              <path d="M0 -3
+                       C3 10 6 14 21 18
+                       C6 21 3 25 0 39
+                       C-3 25 -6 21 -21 18
+                       C-6 14 -3 10 0 -3Z"
+                    fill="#fff"/>
+            </g>
+          </g>
+          <text class="label" x="0" y="76">제미나이</text>
+        </g>
+      </g>
+
+      <!-- 챗GPT / 주변을 살피며 도착, 최종 위치 x=536 -->
+      <g transform="translate(536 198)">
+        <g class="motion gptPosition">
+          <g class="motion jump">
+            <g class="motion gpt">
+              <use href="#body" fill="#2FA37A"/>
+              <g class="motion gptEyes">
+                <use href="#eyes"/>
+              </g>
+              <g transform="translate(0 18)">
+                <use href="#knot"/>
+              </g>
+            </g>
+          </g>
+          <text class="label" x="0" y="76">챗GPT</text>
+        </g>
+      </g>
+
+      <!-- 클로드 / 느긋하게 걸어와 도착, 최종 위치 x=104 -->
+      <g transform="translate(104 198)">
+        <g class="motion claudePosition">
+          <g class="motion jump">
+            <g class="motion claude">
+              <use href="#body" fill="#E07A4F"/>
+              <g class="motion claudeEyes">
+                <use href="#eyes"/>
+              </g>
+              <g transform="translate(0 18)"
+                 fill="none" stroke="#fff"
+                 stroke-width="4.7" stroke-linecap="round">
+                <path d="M0 -18V18 M-18 0H18
+                         M-12.7 -12.7L12.7 12.7
+                         M12.7 -12.7L-12.7 12.7"/>
+                <path d="M-6.9 -16.6L6.9 16.6
+                         M6.9 -16.6L-6.9 16.6
+                         M-16.6 -6.9L16.6 6.9
+                         M-16.6 6.9L16.6 -6.9"
+                      stroke-width="3.4"/>
+              </g>
+            </g>
+          </g>
+          <text class="label" x="0" y="76">클로드</text>
+        </g>
+      </g>
+
+    </g>
+
+    <!-- 진의 말풍선 -->
+    <g transform="translate(248 77)">
+      <g class="motion bubble">
+        <path d="M-69 -24
+                 H69
+                 Q89 -24 89 -4
+                 V2
+                 Q89 22 69 22
+                 H13
+                 L0 34
+                 L-8 22
+                 H-69
+                 Q-89 22 -89 2
+                 V-4
+                 Q-89 -24 -69 -24Z"
+              fill="#fff" stroke="#191919"
+              stroke-width="3"
+              stroke-linejoin="round"
+              stroke-linecap="round"/>
+        <text x="0" y="6" text-anchor="middle"
+              font-size="20" font-weight="700"
+              fill="#191919">우리 팀 해볼까?</text>
+      </g>
+    </g>
+
+  </g>
+</svg>

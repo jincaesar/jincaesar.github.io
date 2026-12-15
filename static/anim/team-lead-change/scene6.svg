@@ -1,0 +1,576 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"
+     width="640" height="360" role="img" aria-labelledby="title">
+  <title id="title">마치며 — 초안은 제미나이, 조율은 팀장 클로드, 검수는 챗GPT. 세 AI가 하이파이브하고 진이 박수를 보내는 6초 반복 장면</title>
+
+  <defs>
+    <linearGradient id="gemColor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5B7CFA"/>
+      <stop offset="1" stop-color="#9B6BF2"/>
+    </linearGradient>
+
+    <style>
+      svg {
+        font-family:'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;
+      }
+      .ink {
+        stroke:#191919;
+        stroke-width:3.5;
+        stroke-linecap:round;
+        stroke-linejoin:round;
+      }
+      .arm {
+        fill:none;
+        stroke:#191919;
+        stroke-width:4;
+        stroke-linecap:round;
+        stroke-linejoin:round;
+      }
+      .label {
+        font-size:17px;
+        font-weight:700;
+        fill:#252525;
+        text-anchor:middle;
+      }
+      .role {
+        font-size:19px;
+        font-weight:900;
+        text-anchor:middle;
+      }
+      .motion {
+        transform-box:fill-box;
+        transform-origin:center;
+        animation-duration:6s;
+        animation-iteration-count:infinite;
+        animation-timing-function:ease-in-out;
+      }
+      .gem {
+        animation-name:gemIdle;
+        transform-origin:center bottom;
+      }
+      .claude {
+        animation-name:claudeIdle;
+        transform-origin:50% 72%;
+      }
+      .gpt {animation-name:gptIdle}
+      .focus {animation-name:focus}
+      .sleepy {animation-name:sleepy}
+      .jin {animation-name:jinIdle}
+      .jinEyes {animation-name:jinLook}
+      .jump {
+        animation-name:jump;
+        transform-origin:center bottom;
+      }
+      .reach {
+        transform:scale(0);
+        transform-origin:left bottom;
+        animation-name:reach;
+      }
+      .leadReach {
+        transform:scale(0);
+        transform-origin:right bottom;
+        animation-name:leadReach;
+      }
+      .burst {
+        opacity:0;
+        animation-name:burst;
+      }
+      .spark {
+        opacity:0;
+        animation-name:spark;
+      }
+      .clapShow {
+        transform:scale(0);
+        transform-origin:left center;
+        animation-name:clapShow;
+      }
+      .clapLeft {
+        transform-origin:left bottom;
+        animation-name:clapLeft;
+      }
+      .clapRight {
+        transform-origin:right bottom;
+        animation-name:clapRight;
+      }
+      .clapLines {
+        opacity:0;
+        animation-name:clapLines;
+      }
+      .bubble {
+        transform:scale(0);
+        transform-origin:left center;
+        animation-name:bubble;
+      }
+      .draft {animation-name:draft}
+      .coordinate {animation-name:coordinate}
+      .review {animation-name:review}
+
+      @keyframes gemIdle {
+        0%,9%,18%,20%,40%,60%,93.33%,100% {
+          transform:translateY(0) scale(1);
+        }
+        1.5%,10.5% {
+          transform:translateY(0) scale(1.06,.91);
+        }
+        5%,14% {
+          transform:translateY(-12px) scale(.98,1.04);
+        }
+        8%,17% {
+          transform:translateY(0) scale(1.05,.93);
+        }
+        28%,34% {transform:rotate(4deg)}
+        46%,55% {transform:rotate(-2deg)}
+      }
+      @keyframes claudeIdle {
+        0%,100% {transform:rotate(-2deg)}
+        10% {transform:rotate(3deg) translateY(-2px)}
+        20%,40%,60%,93.33% {transform:rotate(0)}
+        30%,34% {transform:translateY(-3px)}
+        49% {transform:rotate(-2deg)}
+        56% {transform:rotate(1deg)}
+      }
+      @keyframes sleepy {
+        0%,20%,40%,60%,100% {transform:scaleY(.82)}
+        10%,48% {transform:scaleY(.55)}
+        28%,35%,85% {transform:scaleY(1)}
+        89% {transform:scaleY(.55)}
+      }
+      @keyframes gptIdle {
+        0%,20%,40%,60%,93.33%,100% {
+          transform:translateY(0) rotate(0);
+        }
+        6% {transform:translateY(-2px) rotate(-3deg)}
+        14% {transform:translateY(-2px) rotate(3deg)}
+        28%,34% {transform:rotate(-4deg)}
+        48%,55% {transform:rotate(2deg)}
+      }
+      @keyframes focus {
+        0%,20%,40%,60%,100% {
+          transform:translateX(0) scaleY(.85);
+        }
+        4%,8% {transform:translateX(-6px) scaleY(.55)}
+        12%,16% {transform:translateX(6px) scaleY(.55)}
+        27%,35% {transform:translateX(-3px) scaleY(.95)}
+        45%,53% {transform:translateX(-3px) scaleY(.6)}
+        78%,83% {transform:translateX(0) scaleY(.48)}
+        86%,91% {transform:translateX(0) scaleY(.95)}
+      }
+      @keyframes reach {
+        0%,20%,40%,100% {transform:scale(0)}
+        23% {transform:scale(.24)}
+        27% {transform:scale(.78)}
+        30% {transform:scale(1.015)}
+        31.5%,34% {transform:scale(1)}
+        37% {transform:scale(.63)}
+      }
+      @keyframes leadReach {
+        0%,20%,40%,100% {transform:scale(0)}
+        24% {transform:scale(.34)}
+        28% {transform:scale(.88)}
+        30% {transform:scale(1.015)}
+        31.5%,34% {transform:scale(1)}
+        37% {transform:scale(.6)}
+      }
+      @keyframes burst {
+        0%,29.4% {opacity:0;transform:scale(.35)}
+        30% {opacity:1;transform:scale(.8)}
+        32% {opacity:1;transform:scale(1)}
+        35.5% {opacity:0;transform:scale(1.16)}
+        36%,100% {opacity:0;transform:scale(1.16)}
+      }
+      @keyframes spark {
+        0%,29.4% {opacity:0;transform:scale(.2) rotate(-15deg)}
+        30.5% {opacity:1;transform:scale(1.18) rotate(5deg)}
+        32.5% {opacity:1;transform:scale(1) rotate(0)}
+        36%,100% {opacity:0;transform:scale(.4) rotate(15deg)}
+      }
+      @keyframes jinIdle {
+        0%,100% {transform:rotate(-4deg)}
+        11% {transform:rotate(5deg)}
+        20%,35% {transform:rotate(-5deg)}
+        40%,60% {transform:rotate(0)}
+        43%,49%,55% {transform:translateY(-3px) rotate(1deg)}
+        46%,52%,58% {transform:translateY(0) rotate(-1deg)}
+        68% {transform:rotate(-5deg)}
+        80% {transform:rotate(4deg)}
+        91% {transform:rotate(0)}
+      }
+      @keyframes jinLook {
+        0%,100% {transform:translate(-4px,-2px)}
+        12% {transform:translate(4px,-2px)}
+        20%,38% {transform:translate(0,-3px)}
+        42%,58% {transform:translate(3px,-1px) scaleY(.85)}
+        65% {transform:translate(-5px,-2px)}
+        74% {transform:translate(0,-2px)}
+        82% {transform:translate(5px,-2px)}
+        92% {transform:translate(0,-2px)}
+      }
+      @keyframes clapShow {
+        0%,40%,60%,100% {transform:scale(0)}
+        42%,58% {transform:scale(1)}
+      }
+      @keyframes clapLeft {
+        0%,42%,47%,52%,57%,100% {transform:rotate(-12deg)}
+        44.5%,49.5%,54.5% {transform:rotate(0)}
+      }
+      @keyframes clapRight {
+        0%,42%,47%,52%,57%,100% {transform:rotate(12deg)}
+        44.5%,49.5%,54.5% {transform:rotate(0)}
+      }
+      @keyframes clapLines {
+        0%,44%,47%,49%,52%,54%,57%,100% {
+          opacity:0;transform:scale(.65);
+        }
+        44.5%,49.5%,54.5% {
+          opacity:1;transform:scale(1);
+        }
+        46%,51%,56% {
+          opacity:0;transform:scale(1.25);
+        }
+      }
+      @keyframes bubble {
+        0%,40%,60%,100% {transform:scale(0)}
+        43% {transform:scale(1.045)}
+        45%,57% {transform:scale(1)}
+        58.5% {transform:scale(.9)}
+      }
+      @keyframes draft {
+        0%,60%,68%,100% {transform:scale(1)}
+        64% {transform:scale(1.3)}
+      }
+      @keyframes coordinate {
+        0%,68%,76%,100% {transform:scale(1)}
+        72% {transform:scale(1.3)}
+      }
+      @keyframes review {
+        0%,76%,84%,100% {transform:scale(1)}
+        80% {transform:scale(1.3)}
+      }
+      @keyframes jump {
+        0%,84%,93.33%,100% {
+          transform:translateY(0) scale(1);
+        }
+        85.5% {
+          transform:translateY(0) scale(1.055,.92);
+        }
+        88.5% {
+          transform:translateY(-13px) scale(.98,1.035);
+        }
+        91% {
+          transform:translateY(0) scale(1.055,.91);
+        }
+        92.3% {
+          transform:translateY(-2px) scale(.99,1.01);
+        }
+      }
+    </style>
+
+    <rect id="body" class="ink" x="-60" y="-42.5"
+          width="120" height="85" rx="32"/>
+
+    <g id="eyes" class="ink" fill="#fff">
+      <ellipse cx="-17" cy="-19" rx="12" ry="13.5"/>
+      <ellipse cx="17" cy="-19" rx="12" ry="13.5"/>
+    </g>
+
+    <g id="glove" fill="#fff" stroke="#191919" stroke-width="2.6"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-9 8
+               C-15 5 -17 0 -16 -5
+               C-15 -9 -11 -10 -8 -7
+               L-7 -5 L-8 -13
+               C-9 -20 -2 -22 1 -16
+               L2 -11 L3 -17
+               C4 -23 11 -22 12 -16
+               L12 -10
+               C15 -15 21 -12 20 -6
+               L18 1
+               C17 7 13 10 9 12
+               L-6 12Z"/>
+      <path d="M-8 -7C-4 -6 -2 -3 -3 0
+               M2 -11L3 -6 M12 -10L11 -5"
+            fill="none" stroke-width="2.2"/>
+      <path d="M-10 8Q0 11 11 8
+               Q15 8 15 12L14 17
+               Q13 20 9 19L-9 18
+               Q-13 18 -13 14L-13 11Q-13 8 -10 8Z"/>
+      <path d="M-8 14Q0 16 10 14"
+            fill="none" stroke="#D1D7DE" stroke-width="1.7"/>
+    </g>
+
+    <g id="knot" fill="none" stroke="#fff" stroke-width="3.1"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 -19L16.5 -9.5V9.5L0 19L-16.5 9.5V-9.5Z"/>
+      <path d="M0 -19L7 -7L17 -1
+               M16.5 9.5H3L-7 15
+               M-16.5 9.5L-10 -2L-10 -13
+               M-16.5 -9.5H-3L7 -15
+               M16.5 -9.5L10 2L10 13
+               M0 19L-7 7L-17 1"/>
+      <path d="M0 -7L6 -3.5V3.5L0 7L-6 3.5V-3.5Z"/>
+    </g>
+
+    <path id="star"
+          d="M0 -10L2.9 -3.5L10 -3.1L4.6 1.7L6.2 8.5
+             L0 4.9L-6.2 8.5L-4.6 1.7L-10 -3.1L-2.9 -3.5Z"
+          fill="#FFD557" stroke="#191919" stroke-width="1.8"
+          stroke-linejoin="round"/>
+
+    <path id="twinkle"
+          d="M0 -9Q1 -1 9 0Q1 1 0 9Q-1 1 -9 0Q-1 -1 0 -9Z"
+          fill="#FFD557" stroke="#D79018" stroke-width="1.3"
+          stroke-linejoin="round"/>
+
+    <g id="podium" stroke="#191919" stroke-width="2.8"
+       stroke-linejoin="round">
+      <path d="M-69 0Q-69 -8 -59 -8H59Q69 -8 69 0
+               V23Q69 35 55 35H-55Q-69 35 -69 23Z"
+            fill="currentColor"/>
+      <rect x="-69" y="-9" width="138" height="15" rx="7.5"
+            fill="#fff"/>
+    </g>
+
+    <g id="captain" stroke="#191919" stroke-linejoin="round"
+       stroke-linecap="round">
+      <path d="M-29 -6L-32 -25
+               Q-32 -31 -24 -33
+               Q0 -41 24 -33
+               Q32 -31 32 -25L29 -6Z"
+            fill="#253D68" stroke-width="3"/>
+      <path d="M-29 -10Q0 -14 29 -10L29 -3H-29Z"
+            fill="#172942" stroke-width="2.5"/>
+      <path d="M-30 -5Q0 -10 30 -5
+               Q38 1 27 4Q0 8 -27 4Q-38 1 -30 -5Z"
+            fill="#334F7C" stroke-width="2.8"/>
+      <g transform="translate(0 -25) scale(.83)">
+        <use href="#star"/>
+      </g>
+      <path d="M-20 -15H-35L-31 -9L-35 -3H-20Z
+               M20 -15H35L31 -9L35 -3H20Z"
+            fill="#E3A735" stroke-width="2"/>
+      <rect x="-22" y="-17" width="44" height="18" rx="3.5"
+            fill="#FFD557" stroke-width="2.2"/>
+      <text x="0" y="-3.5" font-size="13.5" font-weight="900"
+            text-anchor="middle" fill="#192B46" stroke="none">팀장</text>
+    </g>
+
+    <!-- 단상 이동에 맞춰 팔 길이 조정 -->
+    <g id="sideArm">
+      <path class="arm"
+            d="M0 0C35 -8 17 -46 43 -66Q55 -80 68 -86"/>
+      <g transform="translate(80 -98) rotate(39) scale(1.08)">
+        <use href="#glove"/>
+      </g>
+    </g>
+  </defs>
+
+  <rect width="640" height="360" fill="#fff"/>
+
+  <!-- 세 단상 -->
+  <g transform="translate(160 176)">
+    <use href="#podium" color="#E8E4FF"/>
+    <g class="motion draft">
+      <text class="role" y="27" fill="#5743B9">초안</text>
+    </g>
+  </g>
+  <g transform="translate(320 176)">
+    <use href="#podium" color="#FFE5D7"/>
+    <g class="motion coordinate">
+      <text class="role" y="27" fill="#A64320">조율</text>
+    </g>
+  </g>
+  <g transform="translate(480 176)">
+    <use href="#podium" color="#D9F2E7"/>
+    <g class="motion review">
+      <text class="role" y="27" fill="#176B4E">검수</text>
+    </g>
+  </g>
+
+  <!-- 하이파이브 팔 -->
+  <g transform="translate(214 135)">
+    <g class="motion reach">
+      <use href="#sideArm"/>
+    </g>
+  </g>
+  <g transform="translate(426 135) scale(-1 1)">
+    <g class="motion reach">
+      <use href="#sideArm"/>
+    </g>
+  </g>
+
+  <!-- 클로드의 팔 -->
+  <g transform="translate(373 133)">
+    <g class="motion leadReach">
+      <path class="arm"
+            d="M0 0C39 -22 32 -54 4 -68
+               Q-19 -81 -46 -77Q-53 -77 -53 -77"/>
+      <g transform="translate(-53 -91) scale(.93)">
+        <use href="#glove"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- 제미나이 -->
+  <g transform="translate(160 132)">
+    <g class="motion jump">
+      <g class="motion gem">
+        <use href="#body" fill="url(#gemColor)"/>
+        <use href="#eyes"/>
+        <path d="M0 -3
+                 C3 10 6 14 21 18
+                 C6 21 3 25 0 39
+                 C-3 25 -6 21 -21 18
+                 C-6 14 -3 10 0 -3Z"
+              fill="#fff"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- 팀장 클로드 -->
+  <g transform="translate(320 132)">
+    <g class="motion jump">
+      <g class="motion claude">
+        <use href="#body" fill="#E07A4F"/>
+        <g class="motion sleepy">
+          <use href="#eyes"/>
+        </g>
+        <g transform="translate(0 18)" fill="none" stroke="#fff"
+           stroke-width="4.7" stroke-linecap="round">
+          <path d="M0 -18V18 M-18 0H18
+                   M-12.7 -12.7L12.7 12.7
+                   M12.7 -12.7L-12.7 12.7"/>
+          <path d="M-6.9 -16.6L6.9 16.6
+                   M6.9 -16.6L-6.9 16.6
+                   M-16.6 -6.9L16.6 6.9
+                   M-16.6 6.9L16.6 -6.9"
+                stroke-width="3.4"/>
+        </g>
+        <g transform="translate(0 -47)">
+          <use href="#captain"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- 챗GPT -->
+  <g transform="translate(480 132)">
+    <g class="motion jump">
+      <g class="motion gpt">
+        <use href="#body" fill="#2FA37A"/>
+        <g class="motion focus">
+          <use href="#eyes"/>
+        </g>
+        <g transform="translate(0 18)">
+          <use href="#knot"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- 손이 모이는 순간 -->
+  <g transform="translate(320 36)">
+    <g class="motion burst" fill="none" stroke="#EBA92A"
+       stroke-width="3.5" stroke-linecap="round">
+      <path d="M-40 -12L-51 -18 M40 -12L51 -18
+               M-48 4L-60 6 M48 4L60 6
+               M-37 21L-46 29 M37 21L46 29
+               M-16 -23L-20 -30 M16 -23L20 -30"/>
+    </g>
+  </g>
+  <g transform="translate(320 18)">
+    <g class="motion spark">
+      <use href="#star"/>
+    </g>
+  </g>
+  <g transform="translate(255 30)">
+    <g class="motion spark">
+      <use href="#twinkle"/>
+    </g>
+  </g>
+  <g transform="translate(385 30)">
+    <g class="motion spark">
+      <use href="#twinkle"/>
+    </g>
+  </g>
+
+  <!-- AI 이름표 -->
+  <g class="label">
+    <text x="160" y="233">제미나이</text>
+    <text x="320" y="233">클로드</text>
+    <text x="480" y="233">챗GPT</text>
+  </g>
+
+  <!-- 진의 오른쪽 위 말풍선 -->
+  <g transform="translate(222 270)">
+    <g class="motion bubble">
+      <path d="M24 -23H224Q238 -23 238 -9
+               V9Q238 23 224 23H24
+               Q10 23 10 10V9
+               L-5 15L10 -5V-9
+               Q10 -23 24 -23Z"
+            fill="#FFF9E9" stroke="#191919" stroke-width="2.8"
+            stroke-linejoin="round"/>
+      <text x="124" y="6.5" font-size="17" font-weight="800"
+            text-anchor="middle" fill="#252525">자리마다 잘하는 게 달라!</text>
+    </g>
+  </g>
+
+  <!-- 왼쪽 아래 진 -->
+  <g transform="translate(90 293) scale(.82)">
+    <g class="motion jin">
+      <path d="M-8 -39Q-17 -50 -10 -57
+               Q-5 -48 0 -47
+               Q-2 -60 9 -65
+               Q5 -53 8 -48
+               Q17 -57 24 -52
+               Q14 -47 13 -39"
+            fill="#E6E6E6" class="ink"/>
+      <use href="#body" fill="#E6E6E6"/>
+      <g class="motion jinEyes">
+        <use href="#eyes"/>
+      </g>
+      <g transform="translate(0 17)" fill="none" stroke="#30343A"
+         stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-13 -10
+                 C-13 -23 13 -24 13 -10
+                 C13 -2 1 -3 0 5"
+              stroke-width="6.8"/>
+        <circle cy="15" r="3.8" fill="#30343A" stroke="none"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- 진의 박수 -->
+  <g transform="translate(130.33 302.41) scale(1.34426)">
+    <g class="motion clapShow">
+      <path d="M-52 2Q-57 21 -25 22Q11 27 40 8"
+            fill="none" stroke="#191919" stroke-width="2.8"
+            stroke-linecap="round"/>
+      <g class="motion clapLeft">
+        <path d="M0 0Q7 12 18 5Q25 1 27 -6"
+              fill="none" stroke="#191919" stroke-width="2.8"
+              stroke-linecap="round"/>
+        <g transform="translate(31 -15) rotate(28) scale(.68)">
+          <use href="#glove"/>
+        </g>
+      </g>
+      <g class="motion clapRight">
+        <path d="M40 8Q64 15 63 1Q63 -5 56 -8"
+              fill="none" stroke="#191919" stroke-width="2.8"
+              stroke-linecap="round"/>
+        <g transform="translate(51 -15) rotate(-28) scale(-.68 .68)">
+          <use href="#glove"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- 박수 효과선 -->
+  <g transform="translate(185.44 262.08) scale(1.34426)">
+    <g class="motion clapLines" fill="none" stroke="#E5A126"
+       stroke-width="2.8" stroke-linecap="round">
+      <path d="M-10 -3L-15 -10 M0 -5V-14 M10 -3L15 -10"/>
+    </g>
+  </g>
+
+  <text class="label" x="90" y="353">진</text>
+</svg>

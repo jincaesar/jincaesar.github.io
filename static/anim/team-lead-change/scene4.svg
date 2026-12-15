@@ -1,0 +1,651 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"
+     width="640" height="360" role="img" aria-labelledby="title">
+  <title id="title">2기 클로드 팀장 체제. 제미나이의 팀장 모자가 클로드에게 넘어가고, 자료 조사와 초안 작성, 검수 역할과 세 단계의 작업 폴더가 정리되자 진이 박수치는 6초 반복 장면</title>
+
+  <defs>
+    <linearGradient id="gemColor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5B7CFA"/>
+      <stop offset="1" stop-color="#9B6BF2"/>
+    </linearGradient>
+
+    <style>
+      svg {
+        font-family:'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;
+      }
+      .ink {
+        stroke:#191919;
+        stroke-width:3.5;
+        stroke-linecap:round;
+        stroke-linejoin:round;
+      }
+      .arm {
+        fill:none;
+        stroke:#191919;
+        stroke-width:4;
+        stroke-linecap:round;
+        stroke-linejoin:round;
+      }
+      .label {
+        font-size:17px;
+        font-weight:700;
+        fill:#252525;
+        text-anchor:middle;
+      }
+      .role {
+        font-size:16px;
+        font-weight:700;
+        text-anchor:middle;
+      }
+      .folderText {
+        font-size:17px;
+        font-weight:800;
+        fill:#493715;
+        text-anchor:middle;
+      }
+      .motion {
+        transform-box:fill-box;
+        transform-origin:center;
+        animation-duration:6s;
+        animation-iteration-count:infinite;
+        animation-timing-function:ease-in-out;
+      }
+      .scene {animation-name:scene}
+      .hatX {
+        animation-name:hatX;
+        animation-timing-function:linear;
+      }
+      .hatY {animation-name:hatY}
+      .hatTilt {
+        animation-name:hatTilt;
+        transform-origin:center bottom;
+      }
+      .gem {
+        animation-name:bounce;
+        transform-origin:center bottom;
+      }
+      .claude {
+        animation-name:nod;
+        transform-origin:center bottom;
+      }
+      .claudeEyes {animation-name:calm}
+      .gpt {animation-name:gptIdle}
+      .gptEyes {animation-name:focus}
+      .jin {animation-name:jinIdle}
+      .f1,.f2,.f3,.a1,.a2,.roles,.draft,.review,.clap,.spark {
+        opacity:0;
+      }
+      .f1,.f2,.f3 {transform-origin:center bottom}
+      .f1 {animation-name:folderOne}
+      .f2 {animation-name:folderTwo}
+      .f3 {animation-name:folderThree}
+      .a1,.a2 {transform-origin:left center}
+      .a1 {animation-name:arrowOne}
+      .a2 {animation-name:arrowTwo}
+      .roles {animation-name:roles}
+      .draft {
+        animation-name:draft;
+        transform-origin:89% 100%;
+      }
+      .write {
+        animation-name:write;
+        transform-origin:35% 85%;
+        animation-timing-function:linear;
+      }
+      .scribble {
+        stroke-dasharray:110;
+        stroke-dashoffset:110;
+        animation-name:scribble;
+        animation-timing-function:linear;
+      }
+      .review {
+        animation-name:review;
+        transform-origin:88% 100%;
+      }
+      .scan {
+        animation-name:scan;
+        transform-origin:70% 90%;
+      }
+      .clap {
+        animation-name:clapShow;
+        transform-origin:right bottom;
+      }
+      .upperHand {
+        animation-name:upperHand;
+        transform-origin:100% 85%;
+      }
+      .lowerHand {
+        animation-name:lowerHand;
+        transform-origin:100% 15%;
+      }
+      .spark {animation-name:spark}
+
+      @keyframes scene {
+        0%,93.33%,100% {opacity:1}
+        96.5%,97% {opacity:0}
+      }
+
+      @keyframes hatX {
+        0%,10% {transform:translateX(0)}
+        13% {transform:translateX(8px)}
+        17% {transform:translateX(32px)}
+        21.67% {transform:translateX(75px)}
+        26% {transform:translateX(115px)}
+        30% {transform:translateX(140px)}
+        33.33%,96.5% {transform:translateX(150px)}
+        97%,100% {transform:translateX(0)}
+      }
+      @keyframes hatY {
+        0%,10% {transform:translateY(0)}
+        21.67% {transform:translateY(-100px)}
+        33.33% {transform:translateY(0)}
+        38.33% {transform:translateY(7.65px)}
+        43.33%,100% {transform:translateY(0)}
+      }
+      @keyframes hatTilt {
+        0%,10% {transform:rotate(0)}
+        15% {transform:rotate(-13deg)}
+        22% {transform:rotate(4deg)}
+        28% {transform:rotate(11deg)}
+        33.33% {transform:rotate(0)}
+        38.33% {transform:rotate(2deg)}
+        43.33%,100% {transform:rotate(0)}
+      }
+
+      @keyframes bounce {
+        0%,33.33%,43.33%,100% {
+          transform:translateY(0) scale(1);
+        }
+        34.5%,39% {
+          transform:translateY(0) scale(1.055,.91);
+        }
+        36.5% {
+          transform:translateY(-15px) scale(.98,1.035);
+        }
+        41% {
+          transform:translateY(-9px) scale(.99,1.02);
+        }
+        64%,83% {transform:translateY(-2px) rotate(-2deg)}
+        73%,92% {transform:translateY(0) rotate(1deg)}
+      }
+      @keyframes nod {
+        0%,33.33%,43.33%,100% {transform:scale(1)}
+        38.33% {transform:scale(1.035,.91)}
+      }
+      @keyframes calm {
+        0%,33.33%,43.33%,100% {transform:scaleY(.88)}
+        16%,62%,82% {transform:scaleY(.68)}
+        38.33% {transform:scaleY(.28) translateY(4px)}
+        72%,90% {transform:scaleY(.95)}
+      }
+      @keyframes gptIdle {
+        0%,40%,75%,100% {transform:translateY(0)}
+        23%,85% {transform:translateY(-3px)}
+        55%,68% {transform:translateY(-2px) rotate(-2deg)}
+        62% {transform:translateY(-2px) rotate(2deg)}
+      }
+      @keyframes focus {
+        0%,32%,100% {transform:scaleY(.92)}
+        15%,44%,89% {transform:scaleY(.58)}
+        53%,71% {transform:scaleY(.48)}
+        60%,65%,80% {transform:scaleY(.38)}
+      }
+      @keyframes jinIdle {
+        0%,100% {transform:rotate(-3deg)}
+        12%,27% {transform:rotate(-8deg)}
+        35%,48% {transform:rotate(5deg)}
+        60%,73.33% {transform:rotate(-5deg)}
+        77%,84%,91% {transform:translateY(-3px) rotate(-3deg)}
+        80%,87%,93.33% {transform:translateY(0) rotate(2deg)}
+      }
+
+      @keyframes folderOne {
+        0%,43.33% {opacity:0;transform:translateY(9px) scale(.8)}
+        48% {opacity:1;transform:translateY(-2px) scale(1.035)}
+        50%,96.5% {opacity:1;transform:translateY(0) scale(1)}
+        97%,100% {opacity:0;transform:scale(.8)}
+      }
+      @keyframes arrowOne {
+        0%,50% {opacity:0;transform:scaleX(0)}
+        53.33%,96.5% {opacity:1;transform:scaleX(1)}
+        97%,100% {opacity:0;transform:scaleX(0)}
+      }
+      @keyframes folderTwo {
+        0%,53.33% {opacity:0;transform:translateY(9px) scale(.8)}
+        58% {opacity:1;transform:translateY(-2px) scale(1.035)}
+        60%,96.5% {opacity:1;transform:translateY(0) scale(1)}
+        97%,100% {opacity:0;transform:scale(.8)}
+      }
+      @keyframes arrowTwo {
+        0%,60% {opacity:0;transform:scaleX(0)}
+        63.33%,96.5% {opacity:1;transform:scaleX(1)}
+        97%,100% {opacity:0;transform:scaleX(0)}
+      }
+      @keyframes folderThree {
+        0%,63.33% {opacity:0;transform:translateY(9px) scale(.8)}
+        70% {opacity:1;transform:translateY(-2px) scale(1.035)}
+        73.33%,96.5% {opacity:1;transform:translateY(0) scale(1)}
+        97%,100% {opacity:0;transform:scale(.8)}
+      }
+      @keyframes roles {
+        0%,43.33% {opacity:0;transform:translateY(5px)}
+        49%,96.5% {opacity:1;transform:translateY(0)}
+        97%,100% {opacity:0;transform:translateY(5px)}
+      }
+
+      @keyframes draft {
+        0%,43.33% {opacity:0;transform:scale(0)}
+        48% {opacity:1;transform:scale(1.025)}
+        49%,96.5% {opacity:1;transform:scale(1)}
+        97%,100% {opacity:0;transform:scale(0)}
+      }
+      @keyframes write {
+        0%,49%,96.5%,100% {transform:translate(0,0)}
+        50%,64%,78% {transform:translate(-12px,-4px) rotate(-3deg)}
+        52%,66%,80% {transform:translate(-7px,2px) rotate(3deg)}
+        54%,68%,82% {transform:translate(-2px,-4px) rotate(-3deg)}
+        56%,70%,84% {transform:translate(3px,2px) rotate(3deg)}
+        58%,72%,86% {transform:translate(8px,-4px) rotate(-3deg)}
+        60%,74%,88% {transform:translate(13px,2px) rotate(3deg)}
+        62%,76%,90% {transform:translate(15px,-4px) rotate(-2deg)}
+      }
+      @keyframes scribble {
+        0%,49% {stroke-dashoffset:110}
+        61% {stroke-dashoffset:55}
+        76%,96.5% {stroke-dashoffset:0}
+        97%,100% {stroke-dashoffset:110}
+      }
+
+      @keyframes review {
+        0%,48% {opacity:0;transform:scale(0)}
+        53% {opacity:1;transform:scale(1.025)}
+        54%,96.5% {opacity:1;transform:scale(1)}
+        97%,100% {opacity:0;transform:scale(0)}
+      }
+      @keyframes scan {
+        0%,54%,94%,100% {transform:translateX(0)}
+        58%,73%,88% {transform:translate(-8px,-3px) rotate(-4deg)}
+        65%,80% {transform:translate(9px,4px) rotate(4deg)}
+      }
+
+      @keyframes clapShow {
+        0%,73.33% {opacity:0;transform:scale(0)}
+        75.5%,93.33% {opacity:1;transform:scale(1)}
+        96.5%,100% {opacity:0;transform:scale(0)}
+      }
+      @keyframes upperHand {
+        0%,75.5%,81%,87%,93.33%,100% {transform:rotate(10deg)}
+        78%,84%,90% {transform:rotate(-9deg)}
+      }
+      @keyframes lowerHand {
+        0%,75.5%,81%,87%,93.33%,100% {transform:rotate(-10deg)}
+        78%,84%,90% {transform:rotate(9deg)}
+      }
+      @keyframes spark {
+        0%,77%,79.5%,83%,85.5%,89%,91.5%,100% {
+          opacity:0;transform:scale(.6)
+        }
+        78%,84%,90% {opacity:1;transform:scale(1)}
+      }
+    </style>
+
+    <rect id="body" class="ink" x="-60" y="-42.5"
+          width="120" height="85" rx="32"/>
+    <g id="eyes" class="ink" fill="#fff">
+      <ellipse cx="-17" cy="-19" rx="12" ry="13.5"/>
+      <ellipse cx="17" cy="-19" rx="12" ry="13.5"/>
+    </g>
+
+    <g id="paper" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="-30" y="-36" width="60" height="72" rx="4"
+            fill="#fff" stroke="#191919" stroke-width="3.3"/>
+      <path d="M-19 -22H17 M-19 -11H19 M-19 0H10"
+            fill="none" stroke="#A8B1BC" stroke-width="3.3"/>
+    </g>
+
+    <g id="glove" fill="#fff" stroke="#191919" stroke-width="2.6"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-9 8
+               C-15 5 -17 0 -16 -5
+               C-15 -9 -11 -10 -8 -7
+               L-7 -5 L-8 -13
+               C-9 -20 -2 -22 1 -16
+               L2 -11 L3 -17
+               C4 -23 11 -22 12 -16
+               L12 -10
+               C15 -15 21 -12 20 -6
+               L18 1
+               C17 7 13 10 9 12
+               L-6 12Z"/>
+      <path d="M-8 -7C-4 -6 -2 -3 -3 0
+               M2 -11L3 -6 M12 -10L11 -5"
+            fill="none" stroke-width="2.2"/>
+      <path d="M-10 8Q0 11 11 8
+               Q15 8 15 12L14 17
+               Q13 20 9 19L-9 18
+               Q-13 18 -13 14L-13 11Q-13 8 -10 8Z"/>
+      <path d="M-8 14Q0 16 10 14"
+            fill="none" stroke="#D1D7DE" stroke-width="1.7"/>
+    </g>
+
+    <g id="grip" fill="#fff" stroke="#191919" stroke-width="2.6"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-11 7
+               C-17 2 -16 -5 -12 -9
+               Q-9 -14 -4 -12
+               Q0 -17 5 -13
+               Q11 -15 14 -10
+               Q18 -7 15 -2
+               Q19 3 14 7
+               Q11 11 6 12L-5 12Z"/>
+      <path d="M-11 -8Q-3 -5 -5 1
+               M-4 -12Q2 -10 1 -6
+               M5 -13Q10 -10 8 -6
+               M-5 1Q2 -3 9 0Q13 3 9 6L2 7"
+            fill="none" stroke-width="2.2"/>
+      <path d="M-10 8Q0 11 11 8
+               Q15 8 15 12L14 17
+               Q13 20 9 19L-9 18
+               Q-13 18 -13 14L-13 11Q-13 8 -10 8Z"/>
+      <path d="M-8 14Q0 16 10 14"
+            fill="none" stroke="#D1D7DE" stroke-width="1.7"/>
+    </g>
+
+    <g id="pencil" stroke="#191919" stroke-width="2.1"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0L2 -13L28 -43L36 -36L10 -6Z" fill="#FFCE53"/>
+      <path d="M0 0L2 -13L10 -6Z" fill="#F5D2A9"/>
+      <path d="M0 0L1 -5L4 -3Z" fill="#191919"/>
+      <path d="M8 -13L28 -36" fill="none"
+            stroke="#FFE69B" stroke-width="2"/>
+      <path d="M25 -39L28 -43L36 -36L33 -32Z" fill="#BFC7CE"/>
+      <path d="M28 -43L32 -47Q35 -50 38 -47L41 -44
+               Q44 -41 40 -38L36 -36Z" fill="#F18C91"/>
+    </g>
+
+    <g id="magnifier" stroke="#191919"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 12L30 30" stroke-width="9.5" fill="none"/>
+      <path d="M13 13L29 29" stroke="#647485"
+            stroke-width="4.5" fill="none"/>
+      <circle r="19" fill="#D8F4FF" fill-opacity=".56"
+              stroke-width="3.2"/>
+      <path d="M-12 -3Q-10 -11 -3 -12"
+            fill="none" stroke="#fff" stroke-width="3.5"/>
+    </g>
+
+    <g id="knot" fill="none" stroke="#fff" stroke-width="3.1"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 -19L16.5 -9.5V9.5L0 19L-16.5 9.5V-9.5Z"/>
+      <path d="M0 -19L7 -7L17 -1
+               M16.5 9.5H3L-7 15
+               M-16.5 9.5L-10 -2L-10 -13
+               M-16.5 -9.5H-3L7 -15
+               M16.5 -9.5L10 2L10 13
+               M0 19L-7 7L-17 1"/>
+      <path d="M0 -7L6 -3.5V3.5L0 7L-6 3.5V-3.5Z"/>
+    </g>
+
+    <g id="leaderHat" stroke="#191919" stroke-width="3"
+       stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-34 -9L-37 -37
+               Q-39 -48 -25 -52
+               Q0 -60 25 -52
+               Q39 -48 37 -37L34 -9Z"
+            fill="#263F70"/>
+      <path d="M-30 -40Q-15 -48 7 -47"
+            fill="none" stroke="#5874A4" stroke-width="3"/>
+      <path d="M0 -49L3.5 -42L11 -41
+               L5.5 -35.5L7 -28L0 -31.5
+               L-7 -28L-5.5 -35.5L-11 -41L-3.5 -42Z"
+            fill="#FFDA53" stroke-width="1.9"/>
+      <path d="M-36 -25H36L35 -6H-35Z" fill="#FFD35B"/>
+      <path d="M-35 -7Q0 -3 35 -7
+               L43 -4Q46 -1 39 1
+               Q0 4 -39 1Q-46 -1 -43 -4Z"
+            fill="#1D3158"/>
+      <text x="0" y="-10" font-size="16" font-weight="900"
+            text-anchor="middle" stroke="none" fill="#192D50">팀장</text>
+    </g>
+
+    <g id="folder" stroke="#191919" stroke-width="3"
+       stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-74 24V-22Q-74 -28 -68 -28
+               H-31L-20 -19H68Q74 -19 74 -13
+               V24Q74 29 68 29H-68Q-74 29 -74 24Z"
+            fill="#F3B942"/>
+      <path d="M-69 -11H69Q76 -11 75 -4
+               L71 23Q70 29 64 29H-64
+               Q-70 29 -71 23L-75 -4Q-76 -11 -69 -11Z"
+            fill="#FFDA69"/>
+      <path d="M-65 -4H-48"
+            stroke="#FFF1A6" stroke-width="3" fill="none"/>
+    </g>
+
+    <g id="arrow" fill="none" stroke="#596575" stroke-width="4"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-13 0H13M5 -8L13 0L5 8"/>
+    </g>
+  </defs>
+
+  <rect width="640" height="360" fill="#fff"/>
+
+  <g class="motion scene">
+
+    <!-- 작업 순서 -->
+    <g transform="translate(130 40)">
+      <g class="motion f1">
+        <use href="#folder"/>
+        <text class="folderText" y="15">01 작업지시</text>
+      </g>
+    </g>
+    <g transform="translate(225 46)">
+      <g class="motion a1">
+        <use href="#arrow"/>
+      </g>
+    </g>
+    <g transform="translate(320 40)">
+      <g class="motion f2">
+        <use href="#folder"/>
+        <text class="folderText" y="15">02 팀원결과</text>
+      </g>
+    </g>
+    <g transform="translate(415 46)">
+      <g class="motion a2">
+        <use href="#arrow"/>
+      </g>
+    </g>
+    <g transform="translate(510 40)">
+      <g class="motion f3">
+        <use href="#folder"/>
+        <text class="folderText" y="15">03 완성본</text>
+      </g>
+    </g>
+
+    <!-- 제미나이 -->
+    <g transform="translate(110 235)">
+      <g class="motion draft">
+        <path class="arm"
+              d="M54 5C84 -5 87 -59 67 -81
+                 Q55 -94 34 -105"/>
+        <g transform="translate(-17 -99) rotate(-3)">
+          <use href="#paper"/>
+          <path d="M-19 11H19 M-19 22H12"
+                fill="none" stroke="#C3CAD2" stroke-width="3"
+                stroke-linecap="round"/>
+          <path class="motion scribble"
+                d="M-15 -6L-10 2L-5 -6L0 2L5 -6L10 2L15 -6
+                   M-15 7L-10 15L-5 7L0 15L5 7L10 15L15 7"
+                fill="none" stroke="#525EAB" stroke-width="3.3"
+                stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <g class="motion write">
+          <path class="arm" d="M47 -95Q38 -105 20 -113"/>
+          <g transform="translate(-17 -95) scale(1.12)">
+            <use href="#pencil"/>
+          </g>
+          <g transform="translate(12 -118) rotate(-55) scale(1.18)">
+            <use href="#grip"/>
+          </g>
+        </g>
+      </g>
+
+      <g class="motion gem">
+        <use href="#body" fill="url(#gemColor)"/>
+        <use href="#eyes"/>
+        <path d="M0 -3
+                 C3 10 6 14 21 18
+                 C6 21 3 25 0 39
+                 C-3 25 -6 21 -21 18
+                 C-6 14 -3 10 0 -3Z"
+              fill="#fff"/>
+      </g>
+    </g>
+
+    <!-- 클로드 -->
+    <g transform="translate(260 235)">
+      <g class="motion claude">
+        <use href="#body" fill="#E07A4F"/>
+        <g class="motion claudeEyes">
+          <use href="#eyes"/>
+        </g>
+        <g transform="translate(0 18)" fill="none" stroke="#fff"
+           stroke-width="4.7" stroke-linecap="round">
+          <path d="M0 -18V18 M-18 0H18
+                   M-12.7 -12.7L12.7 12.7
+                   M12.7 -12.7L-12.7 12.7"/>
+          <path d="M-6.9 -16.6L6.9 16.6
+                   M6.9 -16.6L-6.9 16.6
+                   M-16.6 -6.9L16.6 6.9
+                   M-16.6 6.9L16.6 -6.9"
+                stroke-width="3.4"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- 챗GPT -->
+    <g transform="translate(410 235)">
+      <g class="motion review">
+        <path class="arm"
+              d="M-54 4C-77 -1 -84 -24 -75 -54
+                 Q-70 -67 -57 -70"/>
+        <g transform="translate(4 -101) rotate(-4)">
+          <use href="#paper"/>
+          <path d="M-19 11H18 M-19 22H8"
+                stroke="#A8B1BC" stroke-width="3.3"
+                stroke-linecap="round"/>
+        </g>
+        <g transform="translate(20 0)">
+          <g class="motion scan">
+            <path class="arm" d="M-89 -58Q-80 -65 -70 -65"/>
+            <g transform="translate(-35 -103) scale(-1.5 1.5)">
+              <use href="#magnifier"/>
+            </g>
+            <g transform="translate(-73 -65) rotate(42) scale(1.29)">
+              <use href="#grip"/>
+            </g>
+          </g>
+        </g>
+      </g>
+
+      <g class="motion gpt">
+        <use href="#body" fill="#2FA37A"/>
+        <g class="motion gptEyes">
+          <use href="#eyes"/>
+        </g>
+        <g transform="translate(0 18)">
+          <use href="#knot"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- 제미나이에서 클로드로 넘어가는 팀장 모자 -->
+    <g transform="translate(110 191)">
+      <g class="motion hatX">
+        <g class="motion hatY">
+          <g class="motion hatTilt">
+            <use href="#leaderHat"/>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- 진 -->
+    <g transform="translate(560 235)">
+      <!-- 몸통 왼쪽 위에서 박수 -->
+      <g class="motion clap">
+        <path class="arm"
+              d="M-43 -24Q-72 -49 -36 -105"/>
+        <path class="arm"
+              d="M-51 -5Q-75 -35 -36 -77"/>
+
+        <g transform="translate(44 -99)">
+          <g class="motion upperHand">
+            <path class="arm"
+                  d="M-76 -6Q-83 -14 -92 -8"/>
+            <g transform="translate(-96 -11) rotate(-105) scale(.91)">
+              <use href="#glove"/>
+            </g>
+          </g>
+
+          <g class="motion lowerHand">
+            <path class="arm"
+                  d="M-76 22Q-84 30 -94 23"/>
+            <g transform="translate(-96 24) rotate(-75) scale(.91)">
+              <use href="#glove" transform="scale(-1 1)"/>
+            </g>
+          </g>
+
+          <g class="motion spark" fill="none" stroke="#E7A42B"
+             stroke-width="5" stroke-linecap="round">
+            <path d="M-124 -3L-136 -8
+                     M-126 8H-141
+                     M-123 19L-135 26"/>
+          </g>
+        </g>
+      </g>
+
+      <g class="motion jin">
+        <path d="M-8 -39Q-17 -50 -10 -57
+                 Q-5 -48 0 -47
+                 Q-2 -60 9 -65
+                 Q5 -53 8 -48
+                 Q17 -57 24 -52
+                 Q14 -47 13 -39"
+              fill="#E6E6E6" class="ink"/>
+        <use href="#body" fill="#E6E6E6"/>
+        <use href="#eyes"/>
+        <g transform="translate(0 17)" fill="none" stroke="#30343A"
+           stroke-linecap="round" stroke-linejoin="round">
+          <path d="M-13 -10
+                   C-13 -23 13 -24 13 -10
+                   C13 -2 1 -3 0 5"
+                stroke-width="6.8"/>
+          <circle cy="15" r="3.8" fill="#30343A" stroke="none"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- 이름표 -->
+    <g class="label">
+      <text x="110" y="301">제미나이</text>
+      <text x="260" y="301">클로드</text>
+      <text x="410" y="301">챗GPT</text>
+      <text x="560" y="301">진</text>
+    </g>
+
+    <!-- 새 역할 -->
+    <g class="motion roles">
+      <g class="role">
+        <rect x="41" y="311" width="138" height="29" rx="14.5"
+              fill="#F0EDFF"/>
+        <text x="110" y="331" fill="#5C51B4">자료 조사·초안</text>
+        <rect x="218" y="311" width="84" height="29" rx="14.5"
+              fill="#FFF0E7"/>
+        <text x="260" y="331" fill="#A74722">팀장</text>
+        <rect x="375" y="311" width="70" height="29" rx="14.5"
+              fill="#E4F6EF"/>
+        <text x="410" y="331" fill="#207657">검수</text>
+      </g>
+    </g>
+  </g>
+</svg>

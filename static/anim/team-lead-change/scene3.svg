@@ -1,0 +1,589 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 640 360" width="640" height="360"
+     role="img" aria-labelledby="title">
+  <title id="title">팀장을 바꾼 이유 — 진이 여러 결과를 비교하는 동안 팀장 제미나이는 결론 깃발을 꽂고 다음 일로 뛰어간다</title>
+
+  <defs>
+    <linearGradient id="gemColor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5B7CFA"/>
+      <stop offset="1" stop-color="#9B6BF2"/>
+    </linearGradient>
+
+    <style>
+      svg {
+        font-family:'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;
+      }
+      .ink {
+        stroke:#191919;
+        stroke-width:3.5;
+        stroke-linecap:round;
+        stroke-linejoin:round;
+      }
+      .arm {
+        fill:none;
+        stroke:#191919;
+        stroke-width:4;
+        stroke-linecap:round;
+        stroke-linejoin:round;
+      }
+      .label {
+        font-size:17px;
+        font-weight:700;
+        fill:#252525;
+        text-anchor:middle;
+      }
+      .motion {
+        transform-box:fill-box;
+        transform-origin:center;
+        animation-duration:6s;
+        animation-iteration-count:infinite;
+        animation-timing-function:ease-in-out;
+      }
+
+      .jin {animation-name:jinTilt}
+      .jinEyes {animation-name:look}
+      .question {animation-name:wonder}
+      .leftArm {
+        animation-name:reach;
+        transform-origin:100% 100%;
+      }
+      .rightArm {
+        animation-name:reach;
+        transform-origin:0% 100%;
+      }
+      .papers {
+        animation-name:papers;
+        transform-origin:center bottom;
+      }
+      .leftSheet {
+        animation-name:fanLeft;
+        transform-origin:center bottom;
+      }
+      .rightSheet {
+        animation-name:fanRight;
+        transform-origin:center bottom;
+      }
+      .midSheet {animation-name:readMiddle}
+      .leftHand {
+        animation-name:handLeft;
+        transform-origin:center bottom;
+      }
+      .rightHand {
+        animation-name:handRight;
+        transform-origin:center bottom;
+      }
+      .bubble {
+        animation-name:speak;
+        transform-origin:8% 100%;
+        opacity:0;
+      }
+
+      .gemExit {
+        animation-name:run;
+        animation-timing-function:linear;
+      }
+      .gemBounce {
+        animation-name:bounce;
+        transform-origin:center bottom;
+      }
+      .hat {
+        animation-name:hatBounce;
+        transform-origin:center bottom;
+      }
+      .gemArm {
+        animation-name:plantArm;
+        transform-origin:100% 100%;
+      }
+      .flag {
+        animation-name:plant;
+        transform-origin:center bottom;
+      }
+      .cloth {
+        animation-name:flutter;
+        transform-origin:left center;
+      }
+      .gemHand {
+        animation-name:release;
+        transform-origin:right center;
+      }
+      .stack {animation-name:stackHit}
+      .impact {
+        animation-name:impact;
+        opacity:0;
+      }
+      .speed {
+        animation-name:speed;
+        opacity:0;
+        transform-origin:right center;
+      }
+      .returnFade {animation-name:returnFade}
+
+      /* 진이 세 장을 차례로 살펴본 뒤 갸웃한다. */
+      @keyframes jinTilt {
+        0%,100% {transform:rotate(0deg)}
+        6%,10% {transform:rotate(-5deg)}
+        13%,16% {transform:rotate(0deg)}
+        20%,25% {transform:rotate(5deg)}
+        31%,40% {transform:rotate(2deg)}
+        47% {transform:rotate(-11deg)}
+        53%,72% {transform:rotate(-8deg)}
+        78% {transform:rotate(-11deg)}
+        85%,93% {transform:rotate(-8deg)}
+      }
+      @keyframes look {
+        0%,100% {transform:translate(0,0)}
+        5%,10% {transform:translate(-7px,-2px)}
+        13%,16% {transform:translate(0,-3px)}
+        20%,25% {transform:translate(7px,-2px)}
+        31%,41% {transform:translate(7px,0)}
+        48%,72% {transform:translate(5px,-1px)}
+        77%,92% {transform:translate(3px,-2px)}
+      }
+      @keyframes wonder {
+        0%,75%,93.3%,100% {transform:scale(1)}
+        81% {transform:scale(1.23)}
+        85% {transform:scale(1.07)}
+        89% {transform:scale(1.17)}
+      }
+
+      /* 양팔과 종이 펼치기 */
+      @keyframes reach {
+        0%,100% {transform:scaleY(0);opacity:0}
+        1% {opacity:1}
+        5% {transform:scaleY(1.025);opacity:1}
+        7%,93.3% {transform:scaleY(1);opacity:1}
+        97% {transform:scaleY(.8);opacity:0}
+      }
+      @keyframes papers {
+        0%,100% {transform:scale(.5);opacity:0}
+        3% {transform:scale(.9);opacity:1}
+        5%,93.3% {transform:scale(1);opacity:1}
+        97% {transform:scale(.85);opacity:0}
+      }
+      @keyframes fanLeft {
+        0%,3%,100% {transform:translateX(42px) rotate(0deg)}
+        7%,10% {transform:translate(-3px,-7px) rotate(-25deg)}
+        14%,25% {transform:translate(0,0) rotate(-22deg)}
+        42%,93.3% {transform:translate(0,1px) rotate(-22deg)}
+        97% {transform:translateX(42px) rotate(0deg)}
+      }
+      @keyframes fanRight {
+        0%,3%,100% {transform:translateX(-42px) rotate(0deg)}
+        9%,16% {transform:translate(0,0) rotate(22deg)}
+        20%,23% {transform:translate(3px,-7px) rotate(25deg)}
+        25%,93.3% {transform:translate(0,0) rotate(22deg)}
+        97% {transform:translateX(-42px) rotate(0deg)}
+      }
+      @keyframes readMiddle {
+        0%,10%,19%,100% {transform:translateY(0)}
+        13%,16% {transform:translateY(-8px)}
+      }
+      @keyframes handLeft {
+        0%,100% {transform:translate(22px,12px) scale(.3);opacity:0}
+        3% {opacity:1}
+        7%,10% {transform:translate(-2px,-4px) scale(1);opacity:1}
+        14%,93.3% {transform:translate(0,0) scale(1);opacity:1}
+        97% {transform:translate(17px,8px) scale(.7);opacity:0}
+      }
+      @keyframes handRight {
+        0%,100% {transform:translate(-22px,12px) scale(.3);opacity:0}
+        3% {opacity:1}
+        8%,16% {transform:translate(0,0) scale(1);opacity:1}
+        20%,23% {transform:translate(2px,-4px) scale(1);opacity:1}
+        25%,93.3% {transform:translate(0,0) scale(1);opacity:1}
+        97% {transform:translate(-17px,8px) scale(.7);opacity:0}
+      }
+
+      /* 2.5~4.5초 말풍선 */
+      @keyframes speak {
+        0%,41.6%,100% {opacity:0;transform:scale(.75)}
+        45% {opacity:1;transform:scale(1.04)}
+        48%,71.5% {opacity:1;transform:scale(1)}
+        75%,99% {opacity:0;transform:scale(.94)}
+      }
+
+      /* 제미나이의 깃발 꽂기 */
+      @keyframes plant {
+        0%,5%,100% {transform:translateY(-47px)}
+        10% {transform:translateY(-57px)}
+        14% {transform:translateY(-50px)}
+        17.5% {transform:translateY(3px)}
+        19% {transform:translateY(-2px)}
+        20%,93.3% {transform:translateY(0)}
+        97% {transform:translateY(-47px)}
+      }
+      @keyframes plantArm {
+        0%,5%,100% {transform:scaleY(1.73);opacity:1}
+        10% {transform:scaleY(1.89);opacity:1}
+        14% {transform:scaleY(1.78);opacity:1}
+        17.5% {transform:scaleY(.95);opacity:1}
+        19%,20% {transform:scaleY(1);opacity:1}
+        23% {transform:scale(.2);opacity:0}
+        24%,96% {transform:scale(0);opacity:0}
+        97% {transform:scaleY(1.73);opacity:0}
+        100% {transform:scaleY(1.73);opacity:1}
+      }
+      @keyframes release {
+        0%,19%,100% {transform:translateX(0) scale(1);opacity:1}
+        21% {transform:translateX(12px) scale(.9);opacity:1}
+        23%,96% {transform:translateX(40px) scale(.2);opacity:0}
+        97% {transform:translateX(0) scale(1);opacity:0}
+      }
+      @keyframes stackHit {
+        0%,17%,21%,100% {transform:translateY(0)}
+        17.5% {transform:translateY(4px)}
+        19% {transform:translateY(-1px)}
+      }
+      @keyframes impact {
+        0%,17%,21%,100% {opacity:0;transform:scale(.55)}
+        17.6% {opacity:1;transform:scale(1)}
+        20% {opacity:0;transform:scale(1.35)}
+      }
+      @keyframes flutter {
+        0%,17%,100% {transform:skewY(0deg) scaleX(1)}
+        19% {transform:skewY(5deg) scaleX(.93)}
+        23%,39%,55%,71%,87% {
+          transform:skewY(-3deg) scaleX(1);
+        }
+        31%,47%,63%,79%,93% {
+          transform:skewY(3deg) scaleX(.95);
+        }
+      }
+
+      /* 1.2~2.5초 오른쪽으로 통통 뛰어나간다. */
+      @keyframes run {
+        0%,20%,100% {transform:translateX(0);opacity:1}
+        23% {transform:translateX(5px);opacity:1}
+        29% {transform:translateX(48px);opacity:1}
+        35% {transform:translateX(105px);opacity:1}
+        41.67% {transform:translateX(200px);opacity:1}
+        42%,93.3% {transform:translateX(200px);opacity:0}
+        94% {transform:translateX(0);opacity:0}
+        98% {transform:translateX(0);opacity:1}
+      }
+      @keyframes bounce {
+        0%,5%,20%,42%,100% {
+          transform:translateY(0) scale(1) rotate(0deg);
+        }
+        10% {transform:translateY(-5px) rotate(-3deg)}
+        17.5% {transform:scale(1.05,.93) rotate(-3deg)}
+        22% {transform:scale(1.08,.87)}
+        26% {transform:translateY(-25px) scale(.97,1.04) rotate(5deg)}
+        30% {transform:translateY(0) scale(1.07,.89)}
+        34% {transform:translateY(-29px) scale(.97,1.04) rotate(7deg)}
+        37% {transform:translateY(0) scale(1.06,.91)}
+        40% {transform:translateY(-20px) rotate(7deg)}
+        95% {transform:translateY(-7px) scale(.98,1.02)}
+        98% {transform:translateY(0) scale(1.04,.95)}
+      }
+      @keyframes hatBounce {
+        0%,20%,42%,100% {transform:translateY(0) rotate(0deg)}
+        25%,33%,40% {transform:translateY(-5px) rotate(5deg)}
+        30%,37% {transform:translateY(0) rotate(-2deg)}
+      }
+      @keyframes speed {
+        0%,22%,41.67%,100% {opacity:0;transform:scaleX(.25)}
+        25%,32%,38% {opacity:1;transform:scaleX(1)}
+        29%,35% {opacity:.45;transform:scaleX(.65)}
+      }
+      @keyframes returnFade {
+        0%,93.3%,100% {opacity:1}
+        96%,97% {opacity:0}
+      }
+    </style>
+
+    <!-- 캐릭터 시트 v4 공통 도형 -->
+    <rect id="body" class="ink" x="-60" y="-42.5"
+          width="120" height="85" rx="32"/>
+    <g id="eyes" class="ink" fill="#fff">
+      <ellipse cx="-17" cy="-19" rx="12" ry="13.5"/>
+      <ellipse cx="17" cy="-19" rx="12" ry="13.5"/>
+    </g>
+
+    <g id="paper" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="-30" y="-36" width="60" height="72" rx="4"
+            fill="#fff" stroke="#191919" stroke-width="3.3"/>
+      <path d="M-19 -22H17 M-19 -11H19 M-19 0H10"
+            fill="none" stroke="#A8B1BC" stroke-width="3.3"/>
+    </g>
+
+    <g id="glove" fill="#fff" stroke="#191919" stroke-width="2.6"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-9 8
+               C-15 5 -17 0 -16 -5
+               C-15 -9 -11 -10 -8 -7
+               L-7 -5 L-8 -13
+               C-9 -20 -2 -22 1 -16
+               L2 -11 L3 -17
+               C4 -23 11 -22 12 -16
+               L12 -10
+               C15 -15 21 -12 20 -6
+               L18 1
+               C17 7 13 10 9 12
+               L-6 12Z"/>
+      <path d="M-8 -7C-4 -6 -2 -3 -3 0
+               M2 -11L3 -6 M12 -10L11 -5"
+            fill="none" stroke-width="2.2"/>
+      <path d="M-10 8Q0 11 11 8
+               Q15 8 15 12L14 17
+               Q13 20 9 19L-9 18
+               Q-13 18 -13 14L-13 11Q-13 8 -10 8Z"/>
+      <path d="M-8 14Q0 16 10 14"
+            fill="none" stroke="#D1D7DE" stroke-width="1.7"/>
+    </g>
+
+    <g id="grip" fill="#fff" stroke="#191919" stroke-width="2.6"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-11 7
+               C-17 2 -16 -5 -12 -9
+               Q-9 -14 -4 -12
+               Q0 -17 5 -13
+               Q11 -15 14 -10
+               Q18 -7 15 -2
+               Q19 3 14 7
+               Q11 11 6 12L-5 12Z"/>
+      <path d="M-11 -8Q-3 -5 -5 1
+               M-4 -12Q2 -10 1 -6
+               M5 -13Q10 -10 8 -6
+               M-5 1Q2 -3 9 0Q13 3 9 6L2 7"
+            fill="none" stroke-width="2.2"/>
+      <path d="M-10 8Q0 11 11 8
+               Q15 8 15 12L14 17
+               Q13 20 9 19L-9 18
+               Q-13 18 -13 14L-13 11Q-13 8 -10 8Z"/>
+      <path d="M-8 14Q0 16 10 14"
+            fill="none" stroke="#D1D7DE" stroke-width="1.7"/>
+    </g>
+
+    <!-- 팀장 모자 -->
+    <g id="captainHat" stroke="#191919" stroke-width="3"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-31 -7L-34 -29
+               Q-34 -43 -17 -47
+               Q0 -52 17 -47
+               Q34 -43 34 -29L31 -7Z"
+            fill="#24385D"/>
+      <path d="M-31 -17H31V-5H-31Z" fill="#16294B"/>
+      <path d="M-31 -9Q-42 -7 -43 -3
+               Q-42 2 -32 2H32
+               Q42 2 43 -3Q42 -7 31 -9Z"
+            fill="#324B77"/>
+      <path d="M0 -45L3.6 -37.5L12 -36.3
+               L6 -30.5L7.5 -22.2L0 -26.2
+               L-7.5 -22.2L-6 -30.5
+               L-12 -36.3L-3.6 -37.5Z"
+            fill="#FFD34E" stroke-width="2"/>
+      <path d="M-24 -22L-36 -21L-32 -13L-36 -6L-23 -7Z
+               M24 -22L36 -21L32 -13L36 -6L23 -7Z"
+            fill="#E9AB35" stroke-width="2.3"/>
+      <rect x="-25" y="-24" width="50" height="21" rx="4"
+            fill="#FFDA68" stroke-width="2.3"/>
+      <text x="0" y="-8.5" font-size="16" font-weight="900"
+            text-anchor="middle" stroke="none" fill="#192D4D">팀장</text>
+    </g>
+
+    <!-- 오른쪽 결과물 더미 -->
+    <g id="stackPage" stroke="#191919" stroke-width="3"
+       stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-43 -13H33L45 10H-34Z" fill="#fff"/>
+      <path d="M-34 10H45V16H-34L-43 -7V-13Z"
+            fill="#E7EBF0"/>
+    </g>
+  </defs>
+
+  <rect width="640" height="360" fill="#fff"/>
+
+  <!-- 진의 양팔 -->
+  <g class="motion leftArm">
+    <path class="arm"
+          d="M146 239C105 231 102 188 119 163
+             Q130 145 144 137"/>
+  </g>
+  <g class="motion rightArm">
+    <path class="arm"
+          d="M254 239C295 231 298 188 281 163
+             Q270 145 256 137"/>
+  </g>
+
+  <!-- 비교할 세 장의 결과 -->
+  <g class="motion papers">
+    <g transform="translate(158 84)">
+      <g class="motion leftSheet">
+        <use href="#paper"/>
+        <path d="M-19 11H16 M-19 22H5"
+              fill="none" stroke="#A8B1BC" stroke-width="3.3"
+              stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <g transform="translate(242 84)">
+      <g class="motion rightSheet">
+        <use href="#paper"/>
+        <path d="M-19 11H10 M-19 22H18"
+              fill="none" stroke="#A8B1BC" stroke-width="3.3"
+              stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <g transform="translate(200 79)">
+      <g class="motion midSheet">
+        <use href="#paper"/>
+        <path d="M-19 11H18 M-19 22H12"
+              fill="none" stroke="#A8B1BC" stroke-width="3.3"
+              stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- 종이를 받쳐 든 흰 장갑 -->
+  <g class="motion leftHand">
+    <g transform="translate(145 121) rotate(14) scale(-1.2 1.2)">
+      <use href="#glove"/>
+    </g>
+  </g>
+  <g class="motion rightHand">
+    <g transform="translate(255 121) rotate(-14) scale(1.2)">
+      <use href="#glove"/>
+    </g>
+  </g>
+
+  <!-- 진 -->
+  <g transform="translate(200 235)">
+    <g class="motion jin">
+      <path d="M-8 -39Q-17 -50 -10 -57
+               Q-5 -48 0 -47
+               Q-2 -60 9 -65
+               Q5 -53 8 -48
+               Q17 -57 24 -52
+               Q14 -47 13 -39"
+            fill="#E6E6E6" class="ink"/>
+      <use href="#body" fill="#E6E6E6"/>
+      <g class="motion jinEyes">
+        <use href="#eyes"/>
+      </g>
+      <g transform="translate(0 17)">
+        <g class="motion question" fill="none" stroke="#30343A"
+           stroke-linecap="round" stroke-linejoin="round">
+          <path d="M-13 -10
+                   C-13 -23 13 -24 13 -10
+                   C13 -2 1 -3 0 5"
+                stroke-width="6.8"/>
+          <circle cy="15" r="3.8" fill="#30343A" stroke="none"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <text class="label" x="200" y="320">진</text>
+
+  <!-- 결과물 더미 -->
+  <g class="motion stack">
+    <g transform="translate(390 265)">
+      <use href="#stackPage"/>
+    </g>
+    <g transform="translate(393 256)">
+      <use href="#stackPage"/>
+    </g>
+    <g transform="translate(389 247)">
+      <use href="#stackPage"/>
+    </g>
+    <g transform="translate(392 238)">
+      <use href="#stackPage"/>
+      <path d="M-29 -6H20 M-25 1H12"
+            fill="none" stroke="#A8B1BC" stroke-width="2.8"
+            stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- 제미나이의 팔 -->
+  <g class="motion gemArm">
+    <path class="arm"
+          d="M481 238C460 254 432 239 425 213
+             Q420 195 404 174"/>
+  </g>
+
+  <!-- 결론 깃발 -->
+  <g class="motion returnFade">
+    <g class="motion flag">
+      <path d="M390 125V236" stroke="#191919" stroke-width="5"
+            stroke-linecap="round" fill="none"/>
+      <path d="M390 129V232" stroke="#7F8998" stroke-width="1.7"
+            stroke-linecap="round" fill="none"/>
+      <circle cx="390" cy="123" r="5"
+              fill="#FFCC51" stroke="#191919" stroke-width="2.8"/>
+
+      <g class="motion cloth">
+        <path d="M391 128
+                 Q407 123 428 129
+                 Q446 134 463 127
+                 L463 167
+                 Q445 174 427 169
+                 Q410 164 391 170Z"
+              fill="#EE4B4B" stroke="#191919" stroke-width="3.2"
+              stroke-linejoin="round"/>
+        <text x="427" y="155" font-size="19" font-weight="900"
+              text-anchor="middle" fill="#fff">결론!</text>
+      </g>
+
+      <g class="motion gemHand">
+        <g transform="translate(391 181) rotate(-65) scale(1.18)">
+          <use href="#grip"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- 꽂는 순간의 충격선 -->
+  <g class="motion impact" fill="none" stroke="#E34A40"
+     stroke-width="3.8" stroke-linecap="round">
+    <path d="M375 219L365 208 M369 229L355 225
+             M405 219L415 208 M411 229L425 225"/>
+  </g>
+
+  <!-- 팀장 제미나이와 함께 이동하는 속도선과 이름표 -->
+  <g class="motion gemExit">
+    <g class="motion speed" fill="none"
+       stroke="#8894EA" stroke-linecap="round">
+      <path d="M451 207H483" stroke-width="4"/>
+      <path d="M438 222H477" stroke-width="3.5"/>
+      <path d="M457 237H483" stroke-width="3"/>
+    </g>
+
+    <g transform="translate(535 235)">
+      <g class="motion gemBounce">
+        <use href="#body" fill="url(#gemColor)"/>
+        <use href="#eyes"/>
+        <path d="M0 -3
+                 C3 10 6 14 21 18
+                 C6 21 3 25 0 39
+                 C-3 25 -6 21 -21 18
+                 C-6 14 -3 10 0 -3Z"
+              fill="#fff"/>
+
+        <g transform="translate(0 -43)">
+          <g class="motion hat">
+            <use href="#captainHat"/>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <text class="label" x="535" y="320">제미나이</text>
+  </g>
+
+  <!-- 진의 말풍선 -->
+  <g class="motion bubble">
+    <path d="M330 22H500
+             Q519 22 519 41
+             V80Q519 99 500 99
+             H350L308 145L321 98
+             Q311 95 311 80
+             V41Q311 22 330 22Z"
+          fill="#fff" class="ink"/>
+    <g fill="#252525" font-size="19" font-weight="700"
+       text-anchor="middle">
+      <text x="415" y="53">여러 결과를</text>
+      <text x="415" y="80">보고 싶은데…</text>
+    </g>
+  </g>
+</svg>

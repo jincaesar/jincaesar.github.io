@@ -1,0 +1,563 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 640 360" width="640" height="360"
+     role="img" aria-labelledby="title">
+  <title id="title">1기 제미나이 팀장 시절. 팀장 모자를 쓴 제미나이가 바쁘게 뛰어다니고, 땀을 흘리며 따라가는 클로드와 챗GPT 옆에 v1, v2, v3 종이가 쌓인다.</title>
+
+  <defs>
+    <linearGradient id="gemColor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5B7CFA"/>
+      <stop offset="1" stop-color="#9B6BF2"/>
+    </linearGradient>
+
+    <style>
+      svg {
+        font-family:'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;
+      }
+      .ink {
+        stroke:#191919;
+        stroke-width:3.5;
+        stroke-linecap:round;
+        stroke-linejoin:round;
+      }
+      .arm {
+        fill:none;
+        stroke:#191919;
+        stroke-width:4;
+        stroke-linecap:round;
+        stroke-linejoin:round;
+      }
+      .label {
+        font-size:17px;
+        font-weight:700;
+        fill:#252525;
+        text-anchor:middle;
+      }
+      .motion {
+        transform-box:fill-box;
+        transform-origin:center;
+        animation-duration:6s;
+        animation-iteration-count:infinite;
+        animation-timing-function:ease-in-out;
+      }
+      .run {animation-name:run}
+      .hop {
+        animation-name:hop;
+        transform-origin:center bottom;
+      }
+      .lean {
+        animation-name:lean;
+        transform-origin:center 72%;
+      }
+      .rightArm {
+        animation-name:rightArm;
+        transform-origin:left center;
+      }
+      .leftArm {
+        animation-name:leftArm;
+        transform-origin:right center;
+      }
+      .point {
+        animation-name:point;
+        transform-origin:left 65%;
+      }
+      .claudeRun,.gptRun {animation-name:claudeRun}
+      .claudeBody {
+        animation-name:claudeBody;
+        transform-origin:center bottom;
+      }
+      .gptBody {
+        animation-name:gptBody;
+        transform-origin:center bottom;
+      }
+      .claudeEyes {animation-name:sleepy}
+      .gptEyes {animation-name:focus}
+      .sweat {
+        animation-name:sweat;
+        opacity:0;
+      }
+      .dropA {
+        animation-name:dropA;
+        transform-origin:center bottom;
+      }
+      .dropB {
+        animation-name:dropB;
+        transform-origin:center bottom;
+      }
+      .sheet {
+        opacity:0;
+        transform-origin:center bottom;
+      }
+      .v1 {animation-name:paperOne}
+      .v2 {animation-name:paperTwo}
+      .v3 {animation-name:paperThree}
+      .hit1 {animation-name:hitOne;opacity:0}
+      .hit2 {animation-name:hitTwo;opacity:0}
+      .hit3 {animation-name:hitThree;opacity:0}
+      .bubble {
+        animation-name:bubble;
+        transform-origin:50% 100%;
+        opacity:0;
+      }
+
+      /* 제미나이의 왕복 달리기 */
+      @keyframes run {
+        0%,50%,100% {transform:translateX(0)}
+        25%,75% {transform:translateX(370px)}
+      }
+      @keyframes hop {
+        0%,8.333%,16.667%,25%,33.333%,41.667%,
+        50%,58.333%,66.667%,75%,83.333%,91.667%,100% {
+          transform:translateY(0) scale(1.035,.955);
+        }
+        4.167%,12.5%,20.833%,29.167%,37.5%,45.833%,
+        54.167%,62.5%,70.833%,79.167%,87.5%,95.833% {
+          transform:translateY(-12px) scale(.99,1.015);
+        }
+      }
+      @keyframes lean {
+        0%,50%,100% {transform:rotate(0)}
+        3%,53% {transform:rotate(8deg)}
+        9%,16%,59%,66% {transform:rotate(4deg)}
+        23%,73% {transform:rotate(8deg)}
+        25%,75% {transform:rotate(0)}
+        28%,78% {transform:rotate(-8deg)}
+        34%,41%,84%,91% {transform:rotate(-4deg)}
+        48%,98% {transform:rotate(-8deg)}
+      }
+      @keyframes rightArm {
+        0%,23.5%,50%,73.5%,100% {
+          transform:scale(1);
+          opacity:1;
+        }
+        24.8%,48.5%,74.8%,98.5% {
+          transform:scale(.08);
+          opacity:0;
+        }
+      }
+      @keyframes leftArm {
+        0%,23.5%,50%,73.5%,100% {
+          transform:scale(.08);
+          opacity:0;
+        }
+        25%,48.5%,75%,98.5% {
+          transform:scale(1);
+          opacity:1;
+        }
+      }
+      @keyframes point {
+        0%,16.667%,33.333%,50%,66.667%,83.333%,100% {
+          transform:rotate(-3deg);
+        }
+        8.333%,25%,41.667%,58.333%,75%,91.667% {
+          transform:rotate(5deg);
+        }
+      }
+
+      /* 두 직원의 가로 이동을 동기화하여 간격 유지 */
+      @keyframes claudeRun {
+        0%,16.667%,100% {transform:translateX(0)}
+        30% {transform:translateX(128px)}
+        33% {transform:translateX(122px)}
+        54% {transform:translateX(5px)}
+        57% {transform:translateX(12px)}
+        79% {transform:translateX(128px)}
+        82% {transform:translateX(119px)}
+        93.333% {transform:translateX(39px)}
+      }
+      @keyframes claudeBody {
+        0%,16.667%,100% {transform:rotate(-2deg)}
+        20%,28%,36%,44%,52%,60%,68%,76%,84%,92% {
+          transform:translateY(-8px) rotate(5deg);
+        }
+        24%,32%,40%,48%,56%,64%,72%,80%,88%,96% {
+          transform:translateY(1px) rotate(-4deg) scale(1.025,.96);
+        }
+      }
+      @keyframes gptBody {
+        0%,19%,100% {transform:rotate(0)}
+        22%,30%,38%,46%,54%,62%,70%,78%,86%,94% {
+          transform:translateY(-9px) rotate(4deg);
+        }
+        26%,34%,42%,50%,58%,66%,74%,82%,90%,97% {
+          transform:translateY(1px) rotate(-4deg) scale(1.03,.95);
+        }
+      }
+      @keyframes sleepy {
+        0%,15%,100% {transform:scaleY(.82)}
+        22%,42%,61%,79% {transform:scaleY(.95)}
+        30%,49%,70%,86%,93% {transform:scaleY(.5)}
+      }
+      @keyframes focus {
+        0%,16%,100% {transform:scaleY(.92)}
+        23%,39%,55%,71%,87% {transform:scaleY(.48)}
+        31%,47%,63%,79%,95% {transform:scaleY(.68)}
+      }
+      @keyframes sweat {
+        0%,16.667%,100% {opacity:0}
+        19%,94% {opacity:1}
+      }
+      @keyframes dropA {
+        0%,16%,32%,48%,64%,80%,96%,100% {
+          transform:translate(0,0) scale(.8);
+        }
+        8%,24%,40%,56%,72%,88% {
+          transform:translate(3px,-5px) scale(1.05);
+        }
+      }
+      @keyframes dropB {
+        0%,16%,32%,48%,64%,80%,96%,100% {
+          transform:translate(2px,-4px) scale(1);
+        }
+        8%,24%,40%,56%,72%,88% {
+          transform:translate(0,2px) scale(.72);
+        }
+      }
+
+      /* 0.5초부터 순차적으로 쌓이는 버전별 종이 */
+      @keyframes paperOne {
+        0%,8.333% {
+          opacity:0;
+          transform:translateY(-44px) rotate(-13deg);
+        }
+        10% {
+          opacity:1;
+          transform:translateY(-35px) rotate(-9deg);
+        }
+        14% {opacity:1;transform:translateY(3px) rotate(0)}
+        15.5% {transform:translateY(-3px) rotate(0)}
+        17%,93.333% {opacity:1;transform:translateY(0)}
+        100% {opacity:0;transform:translateY(7px)}
+      }
+      @keyframes paperTwo {
+        0%,36% {
+          opacity:0;
+          transform:translateY(-43px) rotate(12deg);
+        }
+        38% {
+          opacity:1;
+          transform:translateY(-34px) rotate(8deg);
+        }
+        42% {opacity:1;transform:translateY(3px) rotate(0)}
+        43.5% {transform:translateY(-3px) rotate(0)}
+        45%,93.333% {opacity:1;transform:translateY(0)}
+        100% {opacity:0;transform:translateY(7px)}
+      }
+      @keyframes paperThree {
+        0%,67% {
+          opacity:0;
+          transform:translateY(-35px) rotate(-10deg);
+        }
+        69% {
+          opacity:1;
+          transform:translateY(-29px) rotate(-7deg);
+        }
+        72% {opacity:1;transform:translateY(3px) rotate(0)}
+        73.5% {transform:translateY(-3px)}
+        75%,93.333% {opacity:1;transform:translateY(0)}
+        100% {opacity:0;transform:translateY(7px)}
+      }
+      @keyframes hitOne {
+        0%,13.5%,18%,100% {opacity:0;transform:scale(.75)}
+        14.5% {opacity:1;transform:scale(1)}
+        17.5% {opacity:0;transform:scale(1.15)}
+      }
+      @keyframes hitTwo {
+        0%,41.5%,46%,100% {opacity:0;transform:scale(.75)}
+        42.5% {opacity:1;transform:scale(1)}
+        45.5% {opacity:0;transform:scale(1.15)}
+      }
+      @keyframes hitThree {
+        0%,71.5%,76%,100% {opacity:0;transform:scale(.75)}
+        72.5% {opacity:1;transform:scale(1)}
+        75.5% {opacity:0;transform:scale(1.15)}
+      }
+
+      /* 4.5~5.6초 클로드의 말풍선 */
+      @keyframes bubble {
+        0%,75%,93.333%,100% {
+          opacity:0;
+          transform:scale(.65);
+        }
+        77% {opacity:1;transform:scale(1.04)}
+        79%,91% {opacity:1;transform:scale(1)}
+      }
+    </style>
+
+    <!-- v4 공통 몸통과 눈 -->
+    <rect id="body" class="ink" x="-60" y="-42.5"
+          width="120" height="85" rx="32"/>
+    <g id="eyes" class="ink" fill="#fff">
+      <ellipse cx="-17" cy="-19" rx="12" ry="13.5"/>
+      <ellipse cx="17" cy="-19" rx="12" ry="13.5"/>
+    </g>
+
+    <!-- v4 육각 매듭 -->
+    <g id="knot" fill="none" stroke="#fff" stroke-width="3.1"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 -19L16.5 -9.5V9.5L0 19L-16.5 9.5V-9.5Z"/>
+      <path d="M0 -19L7 -7L17 -1
+               M16.5 9.5H3L-7 15
+               M-16.5 9.5L-10 -2L-10 -13
+               M-16.5 -9.5H-3L7 -15
+               M16.5 -9.5L10 2L10 13
+               M0 19L-7 7L-17 1"/>
+      <path d="M0 -7L6 -3.5V3.5L0 7L-6 3.5V-3.5Z"/>
+    </g>
+
+    <!-- 검지를 뻗은 흰 장갑과 손목 띠 -->
+    <g id="pointGlove" fill="#fff" stroke="#191919"
+       stroke-width="2.6" stroke-linecap="round"
+       stroke-linejoin="round">
+      <path d="M-11 -8
+               Q-9 -14 -3 -14
+               L18 -14
+               C26 -14 27 -5 19 -5
+               L8 -4
+               Q15 -2 12 4
+               Q15 9 9 12
+               Q6 17 0 15
+               L-8 13
+               Q-15 11 -16 5
+               L-16 -1
+               Q-16 -6 -11 -8Z"/>
+      <path d="M-11 -8
+               Q-12 -15 -7 -19
+               Q-3 -22 0 -18
+               L3 -14"/>
+      <path d="M8 -4L3 -4
+               M12 4L5 3
+               M9 12L3 10"
+            fill="none" stroke-width="2.2"/>
+      <path d="M-17 -11Q-14 -8 -14 0
+               Q-14 8 -17 12
+               Q-17 15 -21 15
+               L-25 14
+               Q-28 13 -27 9
+               L-27 -9
+               Q-27 -13 -23 -13
+               L-20 -13Q-18 -13 -17 -11Z"/>
+      <path d="M-22 -8Q-20 0 -22 9"
+            fill="none" stroke="#D1D7DE" stroke-width="1.7"/>
+    </g>
+
+    <g id="pointArm">
+      <path class="arm" d="M0 0C12 9 20 -5 29 -10"/>
+      <g transform="translate(49 -10)">
+        <use href="#pointGlove"/>
+      </g>
+    </g>
+
+    <!-- 남색 팀장 모자 -->
+    <g id="captainHat" stroke="#191919" stroke-width="3"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-32 -48L-34 -64
+               Q-34 -74 -22 -78
+               Q0 -85 22 -78
+               Q34 -74 34 -64
+               L32 -48Z"
+            fill="#263B68"/>
+      <path d="M-32 -64Q0 -60 32 -64L33 -47
+               Q0 -43 -33 -47Z"
+            fill="#40598B"/>
+      <path d="M-31 -48Q0 -45 31 -48
+               L39 -45Q42 -41 35 -40
+               Q0 -37 -35 -40
+               Q-42 -41 -39 -45Z"
+            fill="#192D51"/>
+      <path d="M-19 -76L-16.5 -70.7L-10.5 -70
+               L-15 -65.8L-14 -60L-19 -62.8
+               L-24 -60L-23 -65.8L-27.5 -70
+               L-21.5 -70.7Z"
+            fill="#FFD357" stroke-width="1.8"/>
+      <text x="7" y="-49" text-anchor="middle"
+            font-size="16" font-weight="900"
+            fill="#fff" stroke="none">팀장</text>
+    </g>
+
+    <!-- 땀방울 -->
+    <g id="drop" stroke="#28769D" stroke-width="2.1"
+       stroke-linejoin="round" stroke-linecap="round">
+      <path d="M0 -10C-2 -6 -7 -1 -7 3
+               A7 7 0 0 0 7 3
+               C7 -1 2 -6 0 -10Z"
+            fill="#70D5F5"/>
+      <path d="M-3 1Q-5 5 -1 6"
+            fill="none" stroke="#fff" stroke-width="2"/>
+    </g>
+    <g id="sweatPair">
+      <g transform="translate(48 -55) rotate(24)">
+        <g class="motion dropA">
+          <use href="#drop"/>
+        </g>
+      </g>
+      <g transform="translate(64 -44) rotate(43) scale(.7)">
+        <g class="motion dropB">
+          <use href="#drop"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- 버전 번호가 왼쪽에 남도록 만든 종이 -->
+    <g id="versionPaper" stroke-linejoin="round"
+       stroke-linecap="round">
+      <path d="M4 0H59L74 15V88Q74 92 70 92
+               H4Q0 92 0 88V4Q0 0 4 0Z"
+            fill="#fff" stroke="#191919" stroke-width="3.3"/>
+      <path d="M59 0V15H74" fill="#E7EBF3"
+            stroke="#191919" stroke-width="2.5"/>
+      <path d="M10 44H61M10 56H55M10 68H61M10 80H38"
+            fill="none" stroke="#A8B1BC" stroke-width="3.3"/>
+    </g>
+    <g id="impact" fill="none" stroke="#E5A43D"
+       stroke-width="3.5" stroke-linecap="round">
+      <path d="M-8 0L-17 -4M-5 -8L-12 -17
+               M82 0L91 -4M79 -8L86 -17"/>
+    </g>
+  </defs>
+
+  <rect width="640" height="360" fill="#fff"/>
+
+  <!-- 제미나이 팀장 -->
+  <g transform="translate(135 106)">
+    <g class="motion run">
+      <g class="motion hop">
+        <g class="motion lean">
+
+          <!-- 오른쪽으로 달릴 때 -->
+          <g transform="translate(54 5)">
+            <g class="motion rightArm">
+              <g class="motion point">
+                <use href="#pointArm"/>
+              </g>
+            </g>
+          </g>
+
+          <!-- 왼쪽으로 달릴 때 -->
+          <g transform="translate(-54 5)">
+            <g class="motion leftArm">
+              <g transform="scale(-1 1)">
+                <g class="motion point">
+                  <use href="#pointArm"/>
+                </g>
+              </g>
+            </g>
+          </g>
+
+          <use href="#body" fill="url(#gemColor)"/>
+          <use href="#eyes"/>
+          <path d="M0 -3
+                   C3 10 6 14 21 18
+                   C6 21 3 25 0 39
+                   C-3 25 -6 21 -21 18
+                   C-6 14 -3 10 0 -3Z"
+                fill="#fff"/>
+          <use href="#captainHat"/>
+        </g>
+      </g>
+      <text class="label" x="0" y="68">제미나이</text>
+    </g>
+  </g>
+
+  <!-- 클로드 -->
+  <g transform="translate(78 280)">
+    <g class="motion claudeRun">
+
+      <g class="motion bubble">
+        <path d="M-45 -99H27
+                 Q39 -99 39 -87
+                 V-75Q39 -63 27 -63
+                 H8L0 -53L-5 -63
+                 H-45Q-57 -63 -57 -75
+                 V-87Q-57 -99 -45 -99Z"
+              fill="#fff" stroke="#191919" stroke-width="2.8"
+              stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="-9" y="-75" text-anchor="middle"
+              font-size="18" font-weight="700"
+              fill="#252525">v3까지…</text>
+      </g>
+
+      <g class="motion sweat">
+        <use href="#sweatPair"/>
+      </g>
+
+      <g class="motion claudeBody">
+        <use href="#body" fill="#E07A4F"/>
+        <g class="motion claudeEyes">
+          <use href="#eyes"/>
+        </g>
+        <g transform="translate(0 18)" fill="none" stroke="#fff"
+           stroke-width="4.7" stroke-linecap="round">
+          <path d="M0 -18V18 M-18 0H18
+                   M-12.7 -12.7L12.7 12.7
+                   M12.7 -12.7L-12.7 12.7"/>
+          <path d="M-6.9 -16.6L6.9 16.6
+                   M6.9 -16.6L-6.9 16.6
+                   M-16.6 -6.9L16.6 6.9
+                   M-16.6 6.9L16.6 -6.9"
+                stroke-width="3.4"/>
+        </g>
+      </g>
+      <text class="label" x="0" y="67">클로드</text>
+    </g>
+  </g>
+
+  <!-- 챗GPT -->
+  <g transform="translate(246 280)">
+    <g class="motion gptRun">
+      <g class="motion sweat">
+        <use href="#sweatPair"/>
+      </g>
+      <g class="motion gptBody">
+        <use href="#body" fill="#2FA37A"/>
+        <g class="motion gptEyes">
+          <use href="#eyes"/>
+        </g>
+        <g transform="translate(0 18)">
+          <use href="#knot"/>
+        </g>
+      </g>
+      <text class="label" x="0" y="67">챗GPT</text>
+    </g>
+  </g>
+
+  <!-- 오른쪽 아래에 차례로 쌓이는 종이 -->
+  <g font-size="23" font-weight="900"
+     text-anchor="middle" fill="#252525">
+
+    <g transform="translate(452 253)">
+      <g class="motion sheet v1">
+        <use href="#versionPaper"/>
+        <text x="20" y="31">v1</text>
+      </g>
+      <g transform="translate(0 90)">
+        <g class="motion hit1">
+          <use href="#impact"/>
+        </g>
+      </g>
+    </g>
+
+    <g transform="translate(497 231)">
+      <g class="motion sheet v2">
+        <use href="#versionPaper"/>
+        <text x="20" y="31">v2</text>
+      </g>
+      <g transform="translate(0 90)">
+        <g class="motion hit2">
+          <use href="#impact"/>
+        </g>
+      </g>
+    </g>
+
+    <g transform="translate(542 209)">
+      <g class="motion sheet v3">
+        <use href="#versionPaper"/>
+        <text x="29" y="31" fill="#525EAB">v3</text>
+      </g>
+      <g transform="translate(0 90)">
+        <g class="motion hit3">
+          <use href="#impact"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

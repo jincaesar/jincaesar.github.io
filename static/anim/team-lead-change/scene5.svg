@@ -1,0 +1,691 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 640 360" width="640" height="360"
+     role="img" aria-labelledby="title">
+  <title id="title">반전! 제미나이가 1분 32초 만에 초안을 쓰고, 클로드 팀장이 사실을 확인해 수정한 뒤 챗GPT가 검수하는 8초 반복 장면</title>
+
+  <defs>
+    <linearGradient id="gemColor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5B7CFA"/>
+      <stop offset="1" stop-color="#9B6BF2"/>
+    </linearGradient>
+
+    <style>
+      svg {
+        font-family:'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;
+      }
+      .ink {
+        stroke:#191919;
+        stroke-width:3.5;
+        stroke-linecap:round;
+        stroke-linejoin:round;
+      }
+      .arm {
+        fill:none;
+        stroke:#191919;
+        stroke-width:4;
+        stroke-linecap:round;
+        stroke-linejoin:round;
+      }
+      .label {
+        font-size:17px;
+        font-weight:700;
+        fill:#252525;
+        text-anchor:middle;
+      }
+      .m {
+        transform-box:fill-box;
+        transform-origin:center;
+        animation-duration:8s;
+        animation-iteration-count:infinite;
+        animation-timing-function:ease-in-out;
+      }
+      .gem {
+        animation-name:gem;
+        transform-origin:center bottom;
+      }
+      .claude {
+        animation-name:claude;
+        transform-origin:50% 75%;
+      }
+      .gpt {animation-name:gpt}
+      .ce {animation-name:ce}
+      .ge {animation-name:ge}
+      .timer {
+        animation-name:timer;
+        transform-origin:50% 100%;
+      }
+      .sheet {animation-name:sheet}
+      .sheetFade {animation-name:sheetFade}
+      .brief {animation-name:brief}
+      .writing {
+        animation-name:writing;
+        stroke-dasharray:250;
+        stroke-dashoffset:250;
+        animation-timing-function:linear;
+      }
+      .edit {
+        animation-name:edit;
+        transform-origin:center;
+      }
+      .giveArm {
+        animation-name:giveArm;
+        transform-origin:right top;
+      }
+      .giveHand {animation-name:giveHand}
+      .draftArm {
+        animation-name:draftArm;
+        transform-origin:22% 0%;
+      }
+      .draft {
+        animation-name:draft;
+        transform-origin:85% 15%;
+      }
+      .write {
+        animation-name:write;
+        animation-timing-function:linear;
+        transform-origin:20% 83%;
+      }
+      .speed {
+        animation-name:speed;
+        animation-timing-function:linear;
+      }
+      .holdArm {
+        animation-name:holdArm;
+        transform-origin:left top;
+      }
+      .hold {animation-name:hold}
+      .reviewArm {
+        animation-name:reviewArm;
+        transform-origin:35% 0%;
+      }
+      .review {
+        animation-name:review;
+        transform-origin:12% 15%;
+      }
+      .scan {animation-name:scan}
+      .thumb {
+        animation-name:thumb;
+        transform-origin:0% 26%;
+      }
+      .check {animation-name:check}
+      .flight {animation-name:flight}
+
+      @keyframes gem {
+        0%,12.5%,37.5%,47.5%,65%,85%,100% {
+          transform:translateY(0) scale(1) rotate(0);
+        }
+        5%,40%,69%,90% {
+          transform:translateY(0) scale(1.055,.925);
+        }
+        9%,44%,75%,95% {
+          transform:translateY(-9px) scale(.985,1.035);
+        }
+        15%,21%,27%,33% {
+          transform:translate(-2px,2px) rotate(-4deg) scale(1.035,.96);
+        }
+        18%,24%,30%,36% {
+          transform:translate(2px,-5px) rotate(3deg) scale(.985,1.035);
+        }
+        55%,80% {transform:rotate(-3deg)}
+      }
+      @keyframes claude {
+        0%,100% {transform:rotate(-3deg)}
+        10% {transform:translate(-3px,2px) rotate(-5deg)}
+        23% {transform:translateY(-3px) rotate(2deg)}
+        37.5% {transform:rotate(-2deg)}
+        47.5% {transform:rotate(0)}
+        52% {transform:translateY(-3px) rotate(-2deg)}
+        57% {transform:translateY(4px) rotate(3deg) scale(1.02,.96)}
+        60% {transform:translateY(-2px) rotate(0)}
+        63% {transform:translateY(3px) rotate(2deg) scale(1.015,.97)}
+        67% {transform:translateY(0) rotate(3deg)}
+        78% {transform:translateY(-3px) rotate(2deg)}
+        90% {transform:rotate(-2deg)}
+      }
+      @keyframes ce {
+        0%,100% {transform:scaleY(.82)}
+        10%,28%,42% {transform:scaleY(.68)}
+        17%,35%,45% {transform:scaleY(.96)}
+        48%,55%,61%,65% {transform:translateY(3px) scaleY(.5)}
+        52%,59% {transform:translateY(1px) scaleY(.64)}
+        68%,83%,93% {transform:scaleY(.9)}
+        76%,88% {transform:scaleY(.62)}
+      }
+      @keyframes gpt {
+        0%,50%,65%,85%,100% {transform:translateY(0)}
+        15%,43%,58% {transform:translateY(-3px)}
+        70%,80% {transform:translate(-2px,1px) rotate(-3deg)}
+        75%,84% {transform:translate(2px,1px) rotate(3deg)}
+        88% {transform:translateY(3px) scale(1.04,.94)}
+        91% {transform:translateY(-6px) scale(.99,1.035)}
+        95% {transform:translateY(0)}
+      }
+      @keyframes ge {
+        0%,32%,62%,87%,100% {transform:scaleY(.92)}
+        15%,47%,57% {transform:scaleY(.62)}
+        66%,84% {transform:translateY(2px) scaleY(.52)}
+        70%,80% {transform:translate(-3px,3px) scaleY(.38)}
+        75%,83% {transform:translate(3px,3px) scaleY(.42)}
+        90%,95% {transform:scaleY(.75)}
+      }
+
+      /* 0~1초 지시서 전달 */
+      @keyframes giveArm {
+        0% {opacity:1;transform:scaleX(.18)}
+        10%,12.5% {opacity:1;transform:scaleX(1)}
+        15% {opacity:0;transform:scale(.04)}
+        96% {opacity:0;transform:scale(.04)}
+        100% {opacity:1;transform:scaleX(.18)}
+      }
+      @keyframes giveHand {
+        0%,100% {opacity:1;transform:translateX(190px)}
+        10%,12.5% {opacity:1;transform:translateX(0)}
+        15% {opacity:0;transform:translate(38px,-14px) scale(.15)}
+        16%,96% {opacity:0;transform:translate(190px,0) scale(.15)}
+        98% {opacity:.5;transform:translateX(190px) scale(.7)}
+      }
+
+      /* 지시서에서 완성된 초안까지 하나의 종이 */
+      @keyframes sheet {
+        0%,100% {transform:translate(190px,0) rotate(0)}
+        10%,12.5% {transform:translate(0,0) rotate(-3deg)}
+        15%,37.5% {transform:translate(0,0) rotate(0)}
+        40% {transform:translate(47.5px,-28px) rotate(12deg)}
+        42.5% {transform:translate(95px,-39px) rotate(5deg)}
+        45% {transform:translate(142.5px,-28px) rotate(-9deg)}
+        47.5% {transform:translate(190px,0) rotate(-3deg)}
+        52% {transform:translate(190px,-9px) rotate(1deg)}
+        57% {transform:translate(190px,4px) rotate(-2deg)}
+        61% {transform:translate(190px,-5px) rotate(1deg)}
+        65% {transform:translate(190px,0) rotate(0)}
+        67.5% {transform:translate(285px,-21px) rotate(7deg)}
+        70%,95% {transform:translate(380px,0) rotate(-3deg)}
+        97.5% {transform:translate(380px,4px) rotate(-3deg)}
+        97.6% {transform:translate(190px,0) rotate(0)}
+      }
+      @keyframes sheetFade {
+        0%,95%,100% {opacity:1}
+        97.5%,97.6% {opacity:0}
+      }
+      @keyframes brief {
+        0%,12.5%,100% {opacity:1}
+        15%,97.5% {opacity:0}
+        97.6% {opacity:1}
+      }
+
+      /* 1~3초 초고속 작성 */
+      @keyframes timer {
+        0%,12.5%,38%,100% {opacity:0;transform:scale(0)}
+        15% {opacity:1;transform:scale(1.1)}
+        17%,35.5% {opacity:1;transform:scale(1)}
+        36.5% {opacity:1;transform:scale(1.04)}
+      }
+      @keyframes draftArm {
+        0%,12.5%,37.5%,100% {opacity:0;transform:scale(0)}
+        14.5%,35.5% {opacity:1;transform:scale(1)}
+        17%,23%,29%,34% {opacity:1;transform:scale(1.04,.95)}
+        20%,26%,32% {opacity:1;transform:scale(.98,1.04)}
+      }
+      @keyframes draft {
+        0%,12.5%,37.5%,100% {opacity:0;transform:scale(0)}
+        14.5% {opacity:1;transform:scale(1.05)}
+        15.5%,35.5% {opacity:1;transform:scale(1)}
+      }
+      @keyframes write {
+        0%,14%,37.5%,100% {transform:translate(0,0)}
+        15% {transform:translate(-15px,-10px) rotate(-4deg)}
+        15.7% {transform:translate(-10px,-2px) rotate(4deg)}
+        16.4% {transform:translate(-5px,-10px) rotate(-4deg)}
+        17.1% {transform:translate(0,-2px) rotate(4deg)}
+        17.8% {transform:translate(5px,-10px) rotate(-4deg)}
+        18.5% {transform:translate(10px,-2px) rotate(4deg)}
+        19.2% {transform:translate(15px,-10px) rotate(-4deg)}
+        20% {transform:translate(-15px,0) rotate(-4deg)}
+        20.7% {transform:translate(-10px,8px) rotate(4deg)}
+        21.4% {transform:translate(-5px,0) rotate(-4deg)}
+        22.1% {transform:translate(0,8px) rotate(4deg)}
+        22.8% {transform:translate(5px,0) rotate(-4deg)}
+        23.5% {transform:translate(10px,8px) rotate(4deg)}
+        24.2% {transform:translate(15px,0) rotate(-4deg)}
+        25% {transform:translate(-15px,10px) rotate(-4deg)}
+        25.7% {transform:translate(-10px,18px) rotate(4deg)}
+        26.4% {transform:translate(-5px,10px) rotate(-4deg)}
+        27.1% {transform:translate(0,18px) rotate(4deg)}
+        27.8% {transform:translate(5px,10px) rotate(-4deg)}
+        28.5% {transform:translate(10px,18px) rotate(4deg)}
+        29.2% {transform:translate(15px,10px) rotate(-4deg)}
+        30% {transform:translate(-15px,20px) rotate(-4deg)}
+        30.7% {transform:translate(-10px,28px) rotate(4deg)}
+        31.4% {transform:translate(-5px,20px) rotate(-4deg)}
+        32.1% {transform:translate(0,28px) rotate(4deg)}
+        32.8% {transform:translate(5px,20px) rotate(-4deg)}
+        33.5% {transform:translate(10px,28px) rotate(4deg)}
+        34.2% {transform:translate(15px,20px) rotate(-4deg)}
+        35.5% {transform:translate(18px,10px) rotate(6deg)}
+      }
+      @keyframes writing {
+        0%,15% {stroke-dashoffset:250}
+        19.2% {stroke-dashoffset:187.5}
+        20% {stroke-dashoffset:187.5}
+        24.2% {stroke-dashoffset:125}
+        25% {stroke-dashoffset:125}
+        29.2% {stroke-dashoffset:62.5}
+        30% {stroke-dashoffset:62.5}
+        34.2%,97.5% {stroke-dashoffset:0}
+        97.6%,100% {stroke-dashoffset:250}
+      }
+      @keyframes speed {
+        0%,14%,36%,100% {opacity:0}
+        15%,18%,21%,24%,27%,30%,33%,35% {
+          opacity:1;transform:translateX(0);
+        }
+        16.5%,19.5%,22.5%,25.5%,28.5%,31.5%,34% {
+          opacity:.15;transform:translateX(9px);
+        }
+      }
+      @keyframes flight {
+        0%,37.5%,47.5%,100% {opacity:0}
+        40% {opacity:.9;transform:translate(0,0)}
+        44% {opacity:.65;transform:translate(50px,-8px)}
+        46% {opacity:0;transform:translate(90px,4px)}
+      }
+
+      /* 3.8~5.2초 사실 확인과 수정 */
+      @keyframes holdArm {
+        0%,46.5%,66.5%,100% {opacity:0;transform:scale(0)}
+        48.5%,65% {opacity:1;transform:scale(1)}
+        52% {opacity:1;transform:scaleY(.88)}
+        57% {opacity:1;transform:scaleY(1.05)}
+        61% {opacity:1;transform:scaleY(.93)}
+      }
+      @keyframes hold {
+        0%,46.5%,66.5%,100% {opacity:0;transform:scale(0)}
+        48.5%,65% {opacity:1;transform:translateY(0) scale(1)}
+        52% {opacity:1;transform:translateY(-9px)}
+        57% {opacity:1;transform:translateY(4px)}
+        61% {opacity:1;transform:translateY(-5px)}
+      }
+      @keyframes edit {
+        0%,58%,97.6%,100% {opacity:0;transform:scale(0)}
+        59.5% {opacity:1;transform:scale(1.4)}
+        61%,97.5% {opacity:1;transform:scale(1)}
+      }
+
+      /* 5.2~6.8초 돋보기 검수 */
+      @keyframes reviewArm {
+        0%,66%,87%,100% {opacity:0;transform:scale(0)}
+        69%,85% {opacity:1;transform:scale(1)}
+        73%,81% {opacity:1;transform:scaleX(1.1)}
+        77% {opacity:1;transform:scaleX(.9)}
+      }
+      @keyframes review {
+        0%,67%,87%,100% {opacity:0;transform:scale(0)}
+        70%,85% {opacity:1;transform:scale(1)}
+      }
+      @keyframes scan {
+        0%,69%,85%,100% {transform:translate(0,0)}
+        71% {transform:translate(-12px,-9px) rotate(-5deg)}
+        75% {transform:translate(13px,-5px) rotate(5deg)}
+        79% {transform:translate(-12px,5px) rotate(-5deg)}
+        83% {transform:translate(13px,10px) rotate(5deg)}
+      }
+
+      /* 6.8~7.6초 엄지척 */
+      @keyframes thumb {
+        0%,85%,97.5%,100% {opacity:0;transform:scale(0) rotate(12deg)}
+        88% {opacity:1;transform:scale(1.08) rotate(-5deg)}
+        90%,95% {opacity:1;transform:scale(1) rotate(0)}
+      }
+      @keyframes check {
+        0%,87%,97.5%,100% {opacity:0;transform:scale(0)}
+        89% {opacity:1;transform:scale(1.25)}
+        91%,95% {opacity:1;transform:scale(1)}
+      }
+    </style>
+
+    <rect id="body" class="ink" x="-60" y="-42.5"
+          width="120" height="85" rx="32"/>
+
+    <g id="eyes" class="ink" fill="#fff">
+      <ellipse cx="-17" cy="-19" rx="12" ry="13.5"/>
+      <ellipse cx="17" cy="-19" rx="12" ry="13.5"/>
+    </g>
+
+    <g id="paper" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="-30" y="-36" width="60" height="72" rx="4"
+            fill="#fff" stroke="#191919" stroke-width="3.3"/>
+      <path d="M-19 -22H17 M-19 -11H19 M-19 0H10"
+            fill="none" stroke="#A8B1BC" stroke-width="3.3"/>
+    </g>
+
+    <g id="grip" fill="#fff" stroke="#191919" stroke-width="2.6"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-11 7
+               C-17 2 -16 -5 -12 -9
+               Q-9 -14 -4 -12
+               Q0 -17 5 -13
+               Q11 -15 14 -10
+               Q18 -7 15 -2
+               Q19 3 14 7
+               Q11 11 6 12L-5 12Z"/>
+      <path d="M-11 -8Q-3 -5 -5 1
+               M-4 -12Q2 -10 1 -6
+               M5 -13Q10 -10 8 -6
+               M-5 1Q2 -3 9 0Q13 3 9 6L2 7"
+            fill="none" stroke-width="2.2"/>
+      <path d="M-10 8Q0 11 11 8
+               Q15 8 15 12L14 17
+               Q13 20 9 19L-9 18
+               Q-13 18 -13 14L-13 11Q-13 8 -10 8Z"/>
+      <path d="M-8 14Q0 16 10 14"
+            fill="none" stroke="#D1D7DE" stroke-width="1.7"/>
+    </g>
+
+    <g id="pencil" stroke="#191919" stroke-width="2.1"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0L2 -13L28 -43L36 -36L10 -6Z" fill="#FFCE53"/>
+      <path d="M0 0L2 -13L10 -6Z" fill="#F5D2A9"/>
+      <path d="M0 0L1 -5L4 -3Z" fill="#191919"/>
+      <path d="M8 -13L28 -36" fill="none"
+            stroke="#FFE69B" stroke-width="2"/>
+      <path d="M25 -39L28 -43L36 -36L33 -32Z" fill="#BFC7CE"/>
+      <path d="M28 -43L32 -47Q35 -50 38 -47L41 -44
+               Q44 -41 40 -38L36 -36Z" fill="#F18C91"/>
+    </g>
+
+    <g id="magnifier" stroke="#191919"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 12L30 30" stroke-width="9.5" fill="none"/>
+      <path d="M13 13L29 29" stroke="#647485"
+            stroke-width="4.5" fill="none"/>
+      <circle r="19" fill="#D8F4FF" fill-opacity=".56"
+              stroke-width="3.2"/>
+      <path d="M-12 -3Q-10 -11 -3 -12"
+            fill="none" stroke="#fff" stroke-width="3.5"/>
+    </g>
+
+    <g id="knot" fill="none" stroke="#fff" stroke-width="3.1"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 -19L16.5 -9.5V9.5L0 19L-16.5 9.5V-9.5Z"/>
+      <path d="M0 -19L7 -7L17 -1
+               M16.5 9.5H3L-7 15
+               M-16.5 9.5L-10 -2L-10 -13
+               M-16.5 -9.5H-3L7 -15
+               M16.5 -9.5L10 2L10 13
+               M0 19L-7 7L-17 1"/>
+      <path d="M0 -7L6 -3.5V3.5L0 7L-6 3.5V-3.5Z"/>
+    </g>
+
+    <g id="hat" stroke="#191919" stroke-width="3"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-31 -5L-29 -24
+               Q-28 -36 -12 -37
+               H12Q28 -36 29 -24L31 -5Z"
+            fill="#263B62"/>
+      <path d="M-29 -15H29L31 -5H-31Z"
+            fill="#172A49" stroke-width="2"/>
+      <path d="M-34 -7Q0 -12 34 -7
+               Q40 -5 35 0Q0 6 -35 0Q-40 -5 -34 -7Z"
+            fill="#344F7F"/>
+      <path d="M0 -33L3.2 -26.5L10.4 -25.5L5.2 -20.5
+               L6.5 -13.3L0 -16.7L-6.5 -13.3L-5.2 -20.5
+               L-10.4 -25.5L-3.2 -26.5Z"
+            fill="#FFD65C" stroke-width="1.8"/>
+      <g transform="translate(0 -3)">
+        <path d="M-23 -7L-36 -10L-33 -2L-36 5L-22 3
+                 M23 -7L36 -10L33 -2L36 5L22 3"
+              fill="#D69A25" stroke-width="2"/>
+        <rect x="-23" y="-12" width="46" height="20"
+              rx="4" fill="#FFD65C" stroke-width="2.2"/>
+        <text y="3" text-anchor="middle" stroke="none"
+              font-size="14" font-weight="900" fill="#172A49">팀장</text>
+      </g>
+    </g>
+
+    <g id="thumbGlove" fill="#fff" stroke="#191919"
+       stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-12 11L-14 -3
+               Q-15 -9 -10 -13
+               Q-4 -18 -4 -26
+               Q-4 -33 1 -33
+               Q8 -32 8 -24
+               Q8 -18 5 -12
+               L15 -12Q22 -12 22 -6
+               Q22 -3 19 -1
+               Q23 3 19 7
+               Q21 12 16 15
+               Q13 20 5 19
+               L-7 17Z"/>
+      <path d="M19 -1H9Q5 -1 6 -6
+               M19 7H10Q6 7 7 3
+               M16 15H9Q5 14 6 11
+               M-10 -13Q-2 -12 0 -6"
+            fill="none" stroke-width="2.1"/>
+      <path d="M-15 9Q-6 13 4 13
+               Q8 13 8 17L7 22
+               Q6 25 2 24L-16 21
+               Q-20 20 -19 16L-18 12Q-18 9 -15 9Z"/>
+      <path d="M-14 16L3 19"
+            stroke="#D1D7DE" stroke-width="1.7" fill="none"/>
+    </g>
+  </defs>
+
+  <rect width="640" height="360" fill="#fff"/>
+
+  <!-- 제미나이 타이머 말풍선 -->
+  <g class="m timer">
+    <path d="M68 25H192Q211 25 211 44V55
+             Q211 74 192 74H149
+             L132 89L128 74H68
+             Q49 74 49 55V44Q49 25 68 25Z"
+          fill="#fff" class="ink"/>
+    <g transform="translate(77 49)"
+       fill="none" stroke="#6859D9" stroke-width="2.6"
+       stroke-linecap="round" stroke-linejoin="round">
+      <circle r="11"/>
+      <path d="M-4 -15H4M0 -15V-11M8 -9L11 -12M0 -6V0L5 3"/>
+    </g>
+    <text x="145" y="57" text-anchor="middle"
+          font-size="22" font-weight="900" fill="#5146AD">1분 32초!</text>
+  </g>
+
+  <!-- 몸 뒤쪽에서 뻗는 작업 팔 -->
+  <g class="m giveArm">
+    <path class="arm"
+          d="M375 156C390 205 325 237 272 238
+             Q215 239 165 246"/>
+  </g>
+
+  <g class="m draftArm">
+    <path class="arm"
+          d="M184 156C214 163 226 202 205 220
+             Q194 232 176 230"/>
+  </g>
+
+  <g class="m holdArm">
+    <path class="arm"
+          d="M265 156C235 175 238 224 255 244
+             Q264 254 280 250"/>
+  </g>
+
+  <g class="m reviewArm">
+    <path class="arm"
+          d="M456 156C424 165 415 211 428 240
+             Q438 265 466 270"/>
+  </g>
+
+  <!-- 제미나이 -->
+  <g transform="translate(130 145)">
+    <g class="m gem">
+      <use href="#body" fill="url(#gemColor)"/>
+      <use href="#eyes"/>
+      <path d="M0 -3
+               C3 10 6 14 21 18
+               C6 21 3 25 0 39
+               C-3 25 -6 21 -21 18
+               C-6 14 -3 10 0 -3Z"
+            fill="#fff"/>
+    </g>
+  </g>
+
+  <!-- 클로드 팀장 -->
+  <g transform="translate(320 145)">
+    <g class="m claude">
+      <use href="#body" fill="#E07A4F"/>
+      <g class="m ce">
+        <use href="#eyes"/>
+      </g>
+      <g transform="translate(0 18)" fill="none" stroke="#fff"
+         stroke-width="4.7" stroke-linecap="round">
+        <path d="M0 -18V18 M-18 0H18
+                 M-12.7 -12.7L12.7 12.7
+                 M12.7 -12.7L-12.7 12.7"/>
+        <path d="M-6.9 -16.6L6.9 16.6
+                 M6.9 -16.6L-6.9 16.6
+                 M-16.6 -6.9L16.6 6.9
+                 M-16.6 6.9L16.6 -6.9"
+              stroke-width="3.4"/>
+      </g>
+      <g transform="translate(0 -46) rotate(-4)">
+        <use href="#hat"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- 챗GPT -->
+  <g transform="translate(510 145)">
+    <g class="m gpt">
+      <use href="#body" fill="#2FA37A"/>
+      <g class="m ge">
+        <use href="#eyes"/>
+      </g>
+      <g transform="translate(0 18)">
+        <use href="#knot"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- 초안 비행 궤적 -->
+  <g class="m flight" fill="none" stroke="#9A8DE9"
+     stroke-width="2.8" stroke-linecap="round">
+    <path d="M137 231Q163 209 190 207"/>
+    <path d="M145 242Q167 225 186 224"/>
+    <path d="M163 245L183 237"/>
+  </g>
+
+  <!-- 지시서 전달, 작성, 비행, 수정, 검수에 공통으로 쓰는 종이 -->
+  <g transform="translate(130 250)">
+    <g class="m sheetFade">
+      <g class="m sheet">
+        <use href="#paper"/>
+
+        <path d="M-19 11H19M-19 22H12"
+              fill="none" stroke="#D5DAE1" stroke-width="2.7"
+              stroke-linecap="round"/>
+
+        <!-- 지시서 상태 -->
+        <g class="m brief">
+          <rect x="-25" y="-31" width="50" height="19"
+                rx="3" fill="#fff"/>
+          <text x="0" y="-17" text-anchor="middle"
+                font-size="13.5" font-weight="900"
+                fill="#263B62">지시서</text>
+          <path d="M-18 -7H18M-18 4H12M-18 15H17"
+                fill="none" stroke="#A8B1BC" stroke-width="3"
+                stroke-linecap="round"/>
+        </g>
+
+        <!-- 제미나이의 손글씨 -->
+        <path class="m writing" pathLength="250"
+              d="M-15 -10L-10 -2L-5 -10L0 -2L5 -10L10 -2L15 -10
+                 M-15 0L-10 8L-5 0L0 8L5 0L10 8L15 0
+                 M-15 10L-10 18L-5 10L0 18L5 10L10 18L15 10
+                 M-15 20L-10 28L-5 20L0 28L5 20L10 28L15 20"
+              fill="none" stroke="#525EAB" stroke-width="2.8"
+              stroke-linecap="round" stroke-linejoin="round"/>
+
+        <!-- 클로드의 빨간 수정 표시 -->
+        <g class="m edit" fill="none" stroke="#E34A40"
+           stroke-width="2.8" stroke-linecap="round"
+           stroke-linejoin="round">
+          <path d="M3 5L19 2"/>
+          <path d="M8 11L13 6L18 11"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- 클로드가 지시서를 건네는 장갑 -->
+  <g class="m giveHand">
+    <g transform="translate(166 248) rotate(-78) scale(1.18)">
+      <use href="#grip"/>
+    </g>
+  </g>
+
+  <!-- 제미나이의 초고속 연필 작업 -->
+  <g class="m draft">
+    <g class="m speed" fill="none" stroke="#8876E7"
+       stroke-width="3" stroke-linecap="round">
+      <path d="M207 195L229 185M213 205L238 201M215 217L234 219"/>
+      <path d="M78 236H92M68 247H89M77 259H90"/>
+    </g>
+    <g transform="translate(130 250)">
+      <g class="m write">
+        <path class="arm" d="M70 -24Q55 -17 37 -23"/>
+        <g transform="scale(1.38)">
+          <use href="#pencil"/>
+        </g>
+        <g transform="translate(30 -27) rotate(-58) scale(1.22)">
+          <use href="#grip"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- 클로드가 원고를 들고 위아래로 확인 -->
+  <g class="m hold">
+    <g transform="translate(283 253) rotate(68) scale(1.2)">
+      <use href="#grip"/>
+    </g>
+  </g>
+
+  <!-- 챗GPT의 돋보기 -->
+  <g class="m review">
+    <g transform="translate(510 243)">
+      <g class="m scan">
+        <path class="arm" d="M-70 21Q-56 33 -39 32"/>
+        <g transform="scale(-1.48 1.48)">
+          <use href="#magnifier"/>
+        </g>
+        <g transform="translate(-36 35) rotate(45) scale(1.24)">
+          <use href="#grip"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- 챗GPT의 다른 손으로 엄지척 -->
+  <g class="m thumb">
+    <path class="arm"
+          d="M566 152C603 151 612 191 588 207Q581 211 576 208"/>
+    <g transform="translate(583 190) rotate(10) scale(1.24)">
+      <use href="#thumbGlove"/>
+    </g>
+  </g>
+
+  <!-- 검수 완료 -->
+  <g class="m check">
+    <circle cx="590" cy="111" r="19" fill="#E2F7EC"
+            stroke="#2FA37A" stroke-width="2.8"/>
+    <path d="M580 111L587 118L601 103"
+          fill="none" stroke="#218D65" stroke-width="5"
+          stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- 이름표 -->
+  <g class="label">
+    <text x="130" y="328">제미나이</text>
+    <text x="320" y="328">클로드</text>
+    <text x="510" y="328">챗GPT</text>
+  </g>
+</svg>
