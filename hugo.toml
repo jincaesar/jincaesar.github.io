@@ -1,0 +1,38 @@
+baseURL = "https://jincaesar.github.io/"
+languageCode = "ko-kr"
+defaultContentLanguage = "ko"
+title = "진의 블로그"
+theme = "PaperMod"
+
+# 검색: PaperMod 내장 검색이 쓰는 index.json 생성
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[params]
+  ShowReadingTime = true
+
+  # 홈 화면 소개 카드
+  [params.homeInfoParams]
+    Title = "진의 블로그"
+    Content = "AI 비서 팀과 함께 배우고 기록하는 공간입니다."
+
+# 상단 메뉴
+[[menu.main]]
+  name = "글"
+  url = "/posts/"
+  weight = 10
+
+[[menu.main]]
+  name = "태그"
+  url = "/tags/"
+  weight = 20
+
+[[menu.main]]
+  name = "검색"
+  url = "/search/"
+  weight = 30
+
+[[menu.main]]
+  name = "소개"
+  url = "/about/"
+  weight = 40
