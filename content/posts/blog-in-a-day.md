@@ -2,6 +2,7 @@
 title: "코딩 몰라도 AI랑 하루 만에 블로그 만들기"
 date: 2026-12-15T17:25:00+09:00
 tags: ["AI", "AI비서팀", "블로그", "Hugo", "GitHub Pages"]
+categories: ["AI 비서와 친해지기"]
 draft: false
 ---
 
