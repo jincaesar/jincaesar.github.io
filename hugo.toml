@@ -1,5 +1,5 @@
 baseURL = "https://jincaesar.github.io/"
-languageCode = "ko-kr"
+locale = "ko-kr"
 defaultContentLanguage = "ko"
 title = "진의 블로그"
 theme = "PaperMod"
