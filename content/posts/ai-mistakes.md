@@ -3,7 +3,7 @@ title: "AI가 말한 적 없는 제 이력을 써 놨습니다"
 date: 2026-12-16T11:00:00+09:00
 tags: ["AI", "AI비서팀", "사실 확인", "검수", "제미나이", "챗GPT", "클로드"]
 categories: ["AI 비서와 친해지기"]
-draft: false
+draft: true
 ---
 
 ## 들어가며
